@@ -1,5 +1,5 @@
 {
-  "updated": "11 Dec 2026 09:59 UTC",
+  "updated": "12 Dec 2026 05:12 UTC",
   "count": 30,
   "items": [
     {
@@ -14,17 +14,6 @@
       "rank": 1
     },
     {
-      "headline": "Liverpool transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-      "summary": "Liverpool transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts Sky Sports",
-      "source": "Sky Sports",
-      "credibility": 9,
-      "relevance": 95,
-      "rank_score": 89.8,
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN0xSQ1gwWDFfSVQyZUU2Ul8zaEplajRXbkN4bWFxNW9rMkNmbWFMQmxfWWpMemdnV0h6VGdzQnZaY0pFQ2xIVEV2RDNvcVN0TS1LZ2tHbEZKeDV4RFpOcTRHRlBGdjZhVXpfdHJPUGVfd04tckg3Q2pDWW1CdHNjS3psSGRtSlZ2cUREdzR2SXRZWjlBT0I1WTdVeFpWbUtVSkJYWkhVMmxUcTBwelR1NlNETUhjakFxYkdja0dUMmVHWFhfRTdfcG4yZVlvbnhNbTRNY2YyV1llY25qdVhybGh2eFh1T2J4SnpzU0FKcw?oc=5",
-      "rank": 2
-    },
-    {
       "headline": "Premier League: 10 things to look out for this weekend",
       "summary": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on ForestIn previous years Fulham could rely on Harry Wilson to take down Brentford. But Wilson left last summer and Álvaro Arbeloa ",
       "source": "The Guardian",
@@ -33,7 +22,7 @@
       "rank_score": 85.1,
       "date": "2026-12-11",
       "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-      "rank": 3
+      "rank": 2
     },
     {
       "headline": "Liverpool dealt January transfer blow after David Ornstein’s latest update - Anfield Index",
@@ -44,11 +33,22 @@
       "rank_score": 85.1,
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeXcwTDNzUk9JbHlOWDFoVjlrTHc1TFZCUzN0ZHo3eUZGRWRGbFlfZHB0YzdNaUxjOG1rMGxIcmw3M1MxOC0wQXFsdDBwQURZS1FrQ2FfeWRHcmZFLVVGRDRzbktINU9na2l0WXF5Ry1MSGRCbk5nVV9iY3o2R2J6UjdGdjc1bXZnUEozSGcxdEtYdDBFZFV1WDdzWHpEN2pSWmhzQ2FOVF9LdXY5cUJr?oc=5",
+      "rank": 3
+    },
+    {
+      "headline": "Resurgent Wirtz named Premier League player of month",
+      "summary": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
+      "source": "BBC Sport",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-11",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
       "rank": 4
     },
     {
-      "headline": "Tiredness? Isak? Midfield balance? The key questions for Liverpool and Iraola on the pitch - The New York Times",
-      "summary": "Tiredness? Isak? Midfield balance? The key questions for Liverpool and Iraola on the pitch The New York Times",
+      "headline": "Tiredness? Isak? Midfield balance? The key questions for Liverpool and Iraola on the pitch - The Athletic - The New York Times",
+      "summary": "Tiredness? Isak? Midfield balance? The key questions for Liverpool and Iraola on the pitch - The Athletic The New York Times",
       "source": "The New York Times",
       "credibility": 10,
       "relevance": 85,
@@ -56,6 +56,39 @@
       "date": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaklKYV9NOUE0ZENkSjdlbDlGcEhOaW9UUlJxNEx5aDBqU2tjUzhOY3BHOWhvQXY5aW9fZFNQZWZ6QjlHNW50YzhpRnpaTW5qQWZxdVNmOElRQXZYM1RVa0pBbHEteFIyb3NlNEM1eUxJREJlX195bk04YVV0OXNIaWlRY1dVcFlJTV9oRGloVllLNXdtbDMxOGt2MEJIYlU?oc=5",
       "rank": 5
+    },
+    {
+      "headline": "Liverpool's Iraola calls on players to step up amid injury, suspension woes - Reuters",
+      "summary": "Liverpool's Iraola calls on players to step up amid injury, suspension woes Reuters",
+      "source": "Reuters",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUZPUF9OcjVvc3ZnZWdVbFdwV1pka1UyQUFRc1hEWExhV0FOVU1DZXlSWUtqSFNuSWMzUDhOQnBZMnp6X21rbl9neEViSWwyU2N4cDFMWDhnLUx3VEZ3Rkg4YnliZWdwM1RNSWZpclFsTXZTN3czT2VYLTd3VHVWQjR2TElLTzFPMUkwSkZHSkc1TWdsWVBXeE1WalNtOGRaYUJycHJjUExRUDZXeHU5MXhsMnJaUy1C?oc=5",
+      "rank": 6
+    },
+    {
+      "headline": "Florian Wirtz named Premier League Player of the Month in November - Liverpool FC",
+      "summary": "Florian Wirtz named Premier League Player of the Month in November Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmhCQkRTeDZHWmJYeW42Q19FdnpGY3RiYTFOYmt5WlN2cGlCazNZaFU1MHlGSWp2QVFjSGRtNlZmNnJJZ0JtS1NoS1pPS2VjVUtfMDFGSHlkT1YyWHJ6aTJrcl8yQzQ0UzQ2YS1PSVFsWk5RWlYtRmZNenVubl9WQWt2WVJDeHVGTDVudm1IcjVFZDdqZmJjenVtakR0T3N1?oc=5",
+      "rank": 7
+    },
+    {
+      "headline": "Andoni Iraola Liverpool press conference RECAP - Virgil van Dijk, Ryan Gravenberch injury latest",
+      "summary": "Andoni Iraola faced the press at 11am ahead of Liverpool's Premier League clash with Leeds United on Saturday afternoon",
+      "source": "Liverpool Echo",
+      "credibility": 7,
+      "relevance": 100,
+      "rank_score": 83.5,
+      "date": "2026-12-11",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-liverpool-press-conference-35041528",
+      "rank": 8
     },
     {
       "headline": "Injury update | Cody Gakpo and Ryan Gravenberch latest ahead of Liverpool v Porto - Liverpool FC",
@@ -66,29 +99,29 @@
       "rank_score": 82.0,
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREtjOWJFY2dpdkJjVHJLQkF3M2NIbzFneDlrT1RzSjUxaktGQndUbkxZcDA1MFpPNXA2SzRLLWs4dWVxMUNiZE56V2VWZ3BwNTdreTRaenZzbkNpeFdJZ294b2cyRTZPRzVmRl9haldCV3ByMjNaRnZ2a2wycnNES3VSaWVXY1J3WndR?oc=5",
-      "rank": 6
+      "rank": 9
     },
     {
-      "headline": "Liverpool 1-2 Porto: Champions League – as it happened",
-      "summary": "Liverpool looked to be in control after Florian Wirtz’s goal but Porto roared back with two late goals to earn a historic victoryAndoni Iraola gives his pre-game thoughts:“We need to freshen up the team, Porto are hard-pressing, they’re goi",
+      "headline": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
+      "summary": "Arsenal’s manager demands more from faltering side, while Liverpool head coach did not like what he saw from team Continue reading...",
       "source": "The Guardian",
       "credibility": 9,
       "relevance": 85,
       "rank_score": 80.3,
-      "date": "2026-12-09",
-      "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
-      "rank": 7
+      "date": "2026-12-11",
+      "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+      "rank": 10
     },
     {
-      "headline": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
-      "summary": "A slice of luck paved the way for Porto to create a slice of history against Liverpool. After 25 previous visits to England without a win, the jubilant Portuguese champions can claim it was long overdue.Two late goals, the first courtesy of",
-      "source": "The Guardian",
+      "headline": "What David Ornstein has now heard about Liverpool & Lamine Camara transfer",
+      "summary": "In an ideal world, Liverpool would be looking at options like Lamine Camara to bolster the midfield in January. However, David Ornstein now reports for The Athletic on X (formerly Twitter) that Monaco are keen to keep hold of their star man",
+      "source": "Empire of the Kop",
       "credibility": 9,
       "relevance": 85,
       "rank_score": 80.3,
-      "date": "2026-12-09",
-      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
-      "rank": 8
+      "date": "2026-12-11",
+      "url": "https://www.empireofthekop.com/2026/12/11/what-david-ornstein-has-now-heard-about-liverpool-lamine-camara-transfer/",
+      "rank": 11
     },
     {
       "headline": "Not midfield: Liverpool have ‘real problems’ in one position they must fix in January after poor Porto showing",
@@ -99,7 +132,18 @@
       "rank_score": 80.3,
       "date": "2026-12-10",
       "url": "https://www.empireofthekop.com/2026/12/10/not-midfield-liverpool-have-real-problems-in-one-position-they-must-fix-in-january-after-poor-porto-showing/",
-      "rank": 9
+      "rank": 12
+    },
+    {
+      "headline": "Virgil van Dijk a doubt - 'Important players' out for Andoni Iraola's Liverpool ahead of Leeds clash - Sky Sports",
+      "summary": "Virgil van Dijk a doubt - 'Important players' out for Andoni Iraola's Liverpool ahead of Leeds clash Sky Sports",
+      "source": "Sky Sports",
+      "credibility": 9,
+      "relevance": 85,
+      "rank_score": 80.3,
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaDU3N2RYNkY4ajhaRkhaeEVkYmFlVzJNNmt3ZkJmTk1ZVDhRQXpNWnRrVk1KOElpSWdoUjVERXdCUVQ0QlAySGR6RHBKSjlGNGRhTVBqVXQzNEFCSm5hYlk2NEtheWxtYUxIZV9ZREttSTE1ZDJhLS1IZFBkQXA2cHdCZlpvOTlpWlI0c2U4aXlLYU5IQ2dYWW52NkVSSnVWMjBFN2NobTd5U3doWVRDVS13dWZ0VzVfWDF6QXJtOHhrR2QxM2doQ3RsbGJwNFNwVnlodg?oc=5",
+      "rank": 13
     },
     {
       "headline": "Fabrizio Romano shares positive Liverpool contract update - Anfield Index",
@@ -110,18 +154,29 @@
       "rank_score": 80.3,
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNlhXdmt6Wmpod2ljWGhwVEtVMWZvdGJKdDczM2l0eUFYRjR1LWhDUWJNTHljdWphR1hNcmx0aTR0eWRTTV96SGxaZFFxTk5abGh0R1QwbHRIbnZ0MkJHNnM5QVdKX0VFX3RoSDNIVHVSUTZBN0ZVMGJKMVdfcTFzQW5OeElMdk9nd1hIX25mdDlQNUdFclViYWln?oc=5",
-      "rank": 10
+      "rank": 14
     },
     {
-      "headline": "Widow of Diogo Jota pays tribute at Anfield",
-      "summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother André Silva.",
+      "headline": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
+      "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
       "source": "BBC Sport",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-09",
-      "url": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
-      "rank": 11
+      "date": "2026-12-11",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
+      "rank": 15
+    },
+    {
+      "headline": "Liverpool and Chelsea battling to agree summer transfer now - Liverpool FC",
+      "summary": "Liverpool and Chelsea battling to agree summer transfer now Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcS1za19qVzFoQi1UeG1IV1Q5eDRUUHY5WEZEVzZBUVRKMkdFOTI0YjhSU2p6SWZpckY1aUxTcWk5LWRaQzBNeFRBeDd1YWNncVRhYUEtNnByM0c5cWJHb3dyZ2pmc3F5a2pHVFdYa1dwaE5VUzVoaUYwZm9wS3ZYUWtsZkN3bVB3WTEzMGtCb2Y1VHNiajJr?oc=5",
+      "rank": 16
     },
     {
       "headline": "Andoni Iraola press conference | Verdict on Liverpool 1-2 Porto - Liverpool FC",
@@ -132,29 +187,29 @@
       "rank_score": 80.0,
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlFEOE9PZGNRbFJXUEE0Qk1uZ3VtZjRSWnluRVJTa1gyMWliWEpkWkZENGFyVExhNDh2UUVJckhlLWZIZTZIWXdDNDFxcnktSWIzemlSLWVKTks1Ujhzb0FvNFd5eENmTU91S1lsSjJsMjdkSzctTGp0VXo2NDcxZlNMaExVN3dVOVJ3?oc=5",
-      "rank": 12
+      "rank": 17
     },
     {
-      "headline": "Friday: Watch Andoni Iraola's pre-Leeds press conference live - Liverpool FC",
-      "summary": "Friday: Watch Andoni Iraola's pre-Leeds press conference live Liverpool FC",
+      "headline": "11am GMT: Watch Andoni Iraola's pre-Leeds press conference live - Liverpool FC",
+      "summary": "11am GMT: Watch Andoni Iraola's pre-Leeds press conference live Liverpool FC",
       "source": "Liverpool FC",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaHJjb0Y2NzBNcGNCenNSalkzeFJwdWFmU3RzbU1IM3N6S0JDZFpUZnJ6TWh6V2pqcGhSeG1jVmRZOHdmUnFXVEtTSTUwMUl2c0xDSjRPMjVjakY2NFh2MnRZUHkwT3hTZ3htSmotelhKMm9sM3FpU1JlNzVVWmJJblB3NzBBdVpkN3JIS1VhYzNpcGxOMjdR?oc=5",
-      "rank": 13
+      "rank": 18
     },
     {
-      "headline": "Watch in full: Andoni Iraola's post-Porto press conference - Liverpool FC",
-      "summary": "Watch in full: Andoni Iraola's post-Porto press conference Liverpool FC",
+      "headline": "Andoni Iraola press conference: Leeds challenge, squad fitness, Porto response and more - Liverpool FC",
+      "summary": "Andoni Iraola press conference: Leeds challenge, squad fitness, Porto response and more Liverpool FC",
       "source": "Liverpool FC",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTlPRzVuc2otWTBOMXU1dHlibjlRQi10VDlZdk0xTXVGa3hQLUpUZDNRaUpIQ3d5alE5WEd0SE9WVWlxQzR4UkpPY0o5SFhPRUswdDBLeVNRdE14X0o5R0ZWVzI0SnItUVltN2FLTFNkeFJweG1hS2dkVjZWVWFZMVItdTJ6REFyTWVB?oc=5",
-      "rank": 14
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzZibzFDQ00xMEluT2llVFZOLTF3S3FjWFpSNXFPNHpQUjEweDFjRUJTNmQ5Y1JuRDVOVDFPMEdrQnBQRWFKVXIyS09VM1hlbVZwRUN1TEN3N1RrbEhGdEpIR1VkSE41STh3b1VzX3hTaWduLUt3UzltbHdYMUdNcWVvUDA1TGZMeVU5R0RBcnoyUEJJS3BPcFBBaERDMjdaQ2c?oc=5",
+      "rank": 19
     },
     {
       "headline": "Andoni Iraola's pre-Leeds press conference - Liverpool FC",
@@ -165,7 +220,7 @@
       "rank_score": 80.0,
       "date": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FWkpCX1U4WUZRdVZSdDlKZE5wNE9Na3pldF9FMVdIVDU4aE1VdmFKdG9fWXNPS0hNaXdqRkpfZnJMZWJYbGJuTDZXQUZ1Y2FxbFhQX3VRUk82dlc1SWktMlhNQ2dybHNOc2wzNEdXMWNLcTBIek84RDROVXR0dms?oc=5",
-      "rank": 15
+      "rank": 20
     },
     {
       "headline": "Post-Match Press Conference: Andoni Iraola's reaction to Liverpool vs Porto | Champions League - Liverpool FC",
@@ -176,7 +231,7 @@
       "rank_score": 80.0,
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jOUtKWDhtZ2Q5VDNKalJ1OGppZGV5YUF6TlhvSzJnaFBlSC0wMjJ1ckI4NUg0d1dicVF0ZXdKWHd1SC15MEJYaVFHOU9NYzlCU0IyZFZxYW81XzFyb3BERzZPVUk1R3N3WmNobVpUbmtkbWExakxxek5ZUQ?oc=5",
-      "rank": 16
+      "rank": 21
     },
     {
       "headline": "Liverpool news: Iraola needs reaction needed against Leeds United - BBC",
@@ -187,18 +242,18 @@
       "rank_score": 80.0,
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yUEhrWFhTQkJRUkRZcTJST1o0SXR3ZmxfejY3TXllSHctTHpqci1kSmttb3pnYWtPN1NWQXZWRjBVb0FzUXJUNWdrOGVaMDJRcTZmNGVFUnZXUFBXOC0zajNQanRwUTNR?oc=5",
-      "rank": 17
+      "rank": 22
     },
     {
-      "headline": "Liverpool 1-2 Porto: What Andoni Iraola and Kostas Tsimikas said - BBC",
-      "summary": "Liverpool 1-2 Porto: What Andoni Iraola and Kostas Tsimikas said BBC",
+      "headline": "Andoni Iraola press conference: Liverpool vs Leeds United - BBC",
+      "summary": "Andoni Iraola press conference: Liverpool vs Leeds United BBC",
       "source": "BBC",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KZVJBajVfM0MzTE9yVUFsTEUxV3FmMG8za3NOTXg5ZXYxM0lBQ1luZU15NFFoVmUwX24wUTZDYkNsV2pBNGw5bEY3NXhjbWRJd3hjeWlfQVVseDVCMTdBaTdGLXdZVDcw?oc=5",
-      "rank": 18
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pR1FXbmtweXNQVEVqUFluNTRKZGVLa1dwZEMwaDJyQVI2bG5ybTZYWGdESmJqVkdhSkpoTG1GOTZHLUw1Z2ZHMy14aUxyR04tMXNMa3hwMjBrUHItVFN5SzRjS2lzZUtm?oc=5",
+      "rank": 23
     },
     {
       "headline": "Porto were brave, Liverpool hapless as Iraola’s side crumbled - The New York Times",
@@ -209,40 +264,51 @@
       "rank_score": 80.0,
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjJnOV9pcWhkeTc2VnhuUDJkN1FsMW9NRG9mM2tDY0V6QVYyZVFnSnZsdXN3NmpGWjUyVXBZNjY1dXZyLWRidVF4YkwtNDdaZXNoMjNQTmRDaUNkYnZfQld0YjdPN0I5WkdWOTVwTkZpNTRZSlVON0liRU1HSnFVRDZDWkZNLTF5LVhOdTl1QUx4X0V4d2tUUFJB?oc=5",
-      "rank": 19
+      "rank": 24
     },
     {
-      "headline": "Match report: Liverpool beaten by Porto in Champions League clash at Anfield - Liverpool FC",
-      "summary": "Match report: Liverpool beaten by Porto in Champions League clash at Anfield Liverpool FC",
+      "headline": "'I'm always ready' - Florian Wirtz feeling fit and sharp for Leeds clash - Liverpool FC",
+      "summary": "'I'm always ready' - Florian Wirtz feeling fit and sharp for Leeds clash Liverpool FC",
       "source": "Liverpool FC",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcFJ3dHl2Z3VKeXViNWM3dVc1UzVQLXNGWUlyaTBobGhNOWt2QWtma0xKWDkyYm1XdDlnT0g4Q3AzMWhwZGxPSVBaelI5V0RyUThCSFlPcmJ0U3VuQXBZUzF2WGw1a0pxQi1IdWlSblljNnBadi13eFNGcFBmVk16VTh3?oc=5",
-      "rank": 20
-    },
-    {
-      "headline": "Liverpool transfer news LIVE: Alex Mac Allister contract talks 'stall' as coach drops exit hint",
-      "summary": "Liverpool are all set to clash with Leeds United in the Premier League on Saturday, but the Reds continue to pull transfer strings behind the scenes",
-      "source": "Liverpool Echo",
-      "credibility": 7,
-      "relevance": 95,
-      "rank_score": 79.3,
       "date": "2026-12-11",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-news-live-35040519",
-      "rank": 21
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmUzTkR5aXFqWGpBVmplczZISTFJMm9reWZwRS1Oa1R0VktsTUpMMS1CclFjYUw5WEcyZVZGNjJsRl8xeDJ4VzRIdUdXYzdENWlaSmFIU0Y1VnVGVy1NZlJ0UXJMS1haLUd5aGJKTHlHMGQwMFlqTEhSZUo3M3RjUjFNOVVHWTZ3MWxCS0JucU9vWklMWXFCLTN2MA?oc=5",
+      "rank": 25
     },
     {
-      "headline": "Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
-      "summary": "Deal gives new investors an option for full takeoverAmit Bhatia: ‘We look forward to supporting FSG’A consortium that includes the Amazon founder Jeff Bezos has been given the green light to purchase a minority stake in Liverpool, paving th",
-      "source": "The Guardian",
-      "credibility": 9,
-      "relevance": 82,
-      "rank_score": 77.5,
-      "date": "2026-12-07",
-      "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
-      "rank": 22
+      "headline": "Florian Wirtz wins LFC Player of the Month award for November - Liverpool FC",
+      "summary": "Florian Wirtz wins LFC Player of the Month award for November Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMGRJV1NtSzJOUk5qQjBkeV9oU1l4LXpGNEFlUnRVR2tlSTRyaURZY0FyNVNBS1dMdUZlUXIyVUJDMlY0MndldEFXaks3ZUVSRWFtc0x6ZEdHVFI3LTVCeVdoQjRoUHlGdTFrcnRJVnV6V0czM2UxTVFMNUc5dGNFdUdjQ05XMFJTQWVyTUQ4OFp4eERlQmU1bXdR?oc=5",
+      "rank": 26
+    },
+    {
+      "headline": "Nottingham Forest v Liverpool: FA Cup fixture details - Liverpool FC",
+      "summary": "Nottingham Forest v Liverpool: FA Cup fixture details Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDNSMmZSdU5wVEFuSjV6QjhaWE1lQVNUV1FlQnhqc2tkOEkwVTZva2hpdHpIekFRUW9BUW5zTVNuWDAzR19aWHRWRWtnNGxQRmY2YkRMd1pVbFdkUU9rMmNNSUhxS20xQm5EVVJJbFhYd09xZURJMjlwM3h1NWpOMUxKSkxxaTBTa0ZHTDcwSVhtMkJyalRjRkRzbw?oc=5",
+      "rank": 27
+    },
+    {
+      "headline": "Alisson Becker claims Premier League Save of the Month accolade - Liverpool FC",
+      "summary": "Alisson Becker claims Premier League Save of the Month accolade Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZGxPVjBld1otNDVmVGI2V3NNUTQtYmU4SFAzVUNLTGlMdFV6ZmN2X1FPU295WFZQMWFXRXB2NXJoZVd1UGlWZFhQS25ZTWVTMFpOQzBKMmU4MTNVUFVZUC1vMjdiVUFtV1JfVmtlaTFrREVnMG04SlJSWGlNLW40bzhCZ2tCRDRfaGc0c0dtV3JqQ1F5NHhaV2V2dW8?oc=5",
+      "rank": 28
     },
     {
       "headline": "Liverpool 'increasingly likely' to sign England star in £50m transfer deal - Liverpool FC",
@@ -253,7 +319,7 @@
       "rank_score": 77.0,
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWx5bEpOc3VfSGR6N3N3V2t3Wk1Kcy1QWDdkc0Zyc01tcjFIUlhqZEFCTmk4cFFaMVQ3RTlCU1ZCY25HeERGdHRyWVNkcE5jLUJTTXZRME96c2I3cGNvUTFhYWowdXNYVWktY1FmOFRHZmdxUm95dWVwOVpwMUl6dGpGX0pvZ281d3VuYUlmdEFIY2lxdWZPT1ljbVJZd2xVbFZULU1jYw?oc=5",
-      "rank": 23
+      "rank": 29
     },
     {
       "headline": "Andoni Iraola confirms massive Liverpool injury boost ahead of Porto clash - Read Liverpool",
@@ -264,88 +330,11 @@
       "rank_score": 77.0,
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYTkyNmVXLWV2T1RkT3dEc0pUQXR2bUhzUVROR1VaV2VOZTIzb0EwRnFrQ00zUDRrNFY3anh1dnNnajJENWNfZXBLUkFhQlhpUDVzS1pjT0xPaUNFb1pVSWpWSFZxMmkyRjQ1MlBxNlByZHpxbHZEbXAxRzRSejFGVmJiX252X2xyNHFmUllXR3Vaek9FTXNBby1OODlqRlI1S2hRX0tNVUY5M1hH?oc=5",
-      "rank": 24
-    },
-    {
-      "headline": "Florian Wirtz wins PFA Premier League Fans' Player of the Month award - Liverpool FC",
-      "summary": "Florian Wirtz wins PFA Premier League Fans' Player of the Month award Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 77,
-      "rank_score": 77.0,
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjlIalBOYmFFcFJYNnotRkw5aFowMGs4aTVKbE5IdnRiQmRYWGNLN1l4ZVF0NEF2WjQweFFqY2FtbGM4b0JfVkQ5alE3QmFWMDFTRWZLT2FTSmpoSUw1VWt3aEdVRHV1QkRYNkotbjFwSHA1MGVqazZ0RzkyakxBUTBrOEEzdHExOXdSZFRqdkI2d0R1Y2lldUtKOTBWTGZXcW9R?oc=5",
-      "rank": 25
-    },
-    {
-      "headline": "Everton 1-1 Liverpool: Premier League – as it happened",
-      "summary": "Dominik Szoboszlai put Liverpool ahead early on, but Everton equalised with a Jeremie Frimpong own goal to secure a pointAs for Liverpool, the’ll surely want Barcola and Isak to run off Keane, who lacks pace, while feeding Ngumoha as often ",
-      "source": "The Guardian",
-      "credibility": 9,
-      "relevance": 80,
-      "rank_score": 75.6,
-      "date": "2026-11-29",
-      "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
-      "rank": 26
-    },
-    {
-      "headline": "Liverpool shouldn’t have let Robertson leave this summer judging by what fans are saying about Kerkez",
-      "summary": "Milos Kerkez has become something of a worry for Liverpool this season. Steve McManaman and James Pearce have both made no secret of the fact that they share this view in the wake of a 2-1 defeat against FC Porto in the Champions League. An",
-      "source": "Empire of the Kop",
-      "credibility": 9,
-      "relevance": 80,
-      "rank_score": 75.6,
-      "date": "2026-12-10",
-      "url": "https://www.empireofthekop.com/2026/12/10/liverpool-shouldnt-have-let-robertson-leave-this-summer-judging-by-what-fans-are-saying-about-kerkez/",
-      "rank": 27
-    },
-    {
-      "headline": "Sky Sports: Liverpool hoping for Rio Ngumoha contract extension ‘soon’",
-      "summary": "Liverpool are reportedly ‘desperate’ to extend Rio Ngumoha’s contract amid interest from Bayern Munich, reports Florian Plettenberg on X (formerly Twitter). The Bavarian giants have identified the English teenager as one of their top target",
-      "source": "Empire of the Kop",
-      "credibility": 9,
-      "relevance": 80,
-      "rank_score": 75.6,
-      "date": "2026-12-10",
-      "url": "https://www.empireofthekop.com/2026/12/10/sky-sports-liverpool-hoping-for-rio-ngumoha-contract-extension-soon/",
-      "rank": 28
-    },
-    {
-      "headline": "Ben Jacobs: The latest on Spurs, Leeds and Liverpool transfer stories - Betway Insider",
-      "summary": "Ben Jacobs: The latest on Spurs, Leeds and Liverpool transfer stories Betway Insider",
-      "source": "Betway Insider",
-      "credibility": 9,
-      "relevance": 80,
-      "rank_score": 75.6,
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeFAwWTZYX2tzUFZTa0RHYWhYT1BuM3VVVklEbFZxczh0dDVWZ1dNWHo0MmI2Umx5clZvcmdfcDRRSWhZcWh1UXJCbjVfTnN5TlNXdklYOURJSUlpenBqZWRSZkZVQTk5VEx2WEtSTDlQTzM5UnlBRThacHJLLUlxRHV6dXFHb18tMGZPSlJ2WVpraTJrbVlUR2VkWERfUHR2Y3Bj?oc=5",
-      "rank": 29
-    },
-    {
-      "headline": "\"On Liverpool's List...\" - Ben Jacobs Discusses 2027 Transfer Targets Including £50m 'Pitbull' - The Redmen TV - Howl.Link",
-      "summary": "\"On Liverpool's List...\" - Ben Jacobs Discusses 2027 Transfer Targets Including £50m 'Pitbull' - The Redmen TV Howl.Link",
-      "source": "Howl.Link",
-      "credibility": 9,
-      "relevance": 80,
-      "rank_score": 75.6,
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1SX2FHVzZRdkpqTVo1OGpxNGdvazhpMWhqLWRJZHNyZnBpUlhocHVwUEx2dzB3Z3BQXzkw?oc=5",
       "rank": 30
     }
   ],
   "rumours": {
     "in": [
-      {
-        "who": "Bradley Barcola",
-        "meta": "LW · PSG",
-        "fee": "undisclosed",
-        "p": "Low",
-        "mentions": 1,
-        "source": "The Guardian",
-        "url": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
-        "date": "2026-11-29",
-        "active": true
-      },
       {
         "who": "Yan Diomande",
         "meta": "RW · RB Leipzig · 19",
@@ -366,6 +355,14 @@
         "who": "Gonçalo Inácio",
         "meta": "CB · Sporting CP",
         "fee": "~£55m clause",
+        "p": "Medium",
+        "mentions": 0,
+        "active": false
+      },
+      {
+        "who": "Bradley Barcola",
+        "meta": "LW · PSG",
+        "fee": "undisclosed",
         "p": "Medium",
         "mentions": 0,
         "active": false
@@ -397,13 +394,13 @@
     ],
     "out": [
       {
-        "who": "Rio Ngumoha",
-        "meta": "RW · Bayern keen",
-        "fee": "undisclosed",
+        "who": "Virgil van Dijk",
+        "meta": "CB · Galatasaray interest",
+        "fee": "low/free",
         "p": "Low",
-        "mentions": 2,
-        "source": "Empire of the Kop",
-        "url": "https://www.empireofthekop.com/2026/12/10/sky-sports-liverpool-hoping-for-rio-ngumoha-contract-extension-soon/",
+        "mentions": 3,
+        "source": "Read Liverpool",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGxHQ3VMd2RzQUhSNUFxYlRXdGdyV3NfUUlEME56cnpKY1BQSF81Q0JOWUdmdmphaWJxMlZKZElsbzRoX3VjYVluVnhZeEtsYi1QaDlLaHhuVGpmYkhfT2JkR1dmbTZjYy13S2ZYZTl0ZklwQTBjSFVlbElxNHROT19zUE5SY19nZkJ1NzJpRmlPZXBCVnhhdU56UVh3VkxkdHB0TXUyTTFqNVBZOW5ibmFR?oc=5",
         "date": "2026-12-10",
         "active": true
       },
@@ -419,42 +416,17 @@
         "active": true
       },
       {
-        "who": "Alexis Mac Allister",
-        "meta": "CM · Real/Atlético links",
-        "fee": "undisclosed",
-        "p": "Low",
-        "mentions": 1,
-        "source": "Liverpool Echo",
-        "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-news-live-35040519",
-        "date": "2026-12-11",
-        "active": true
-      },
-      {
-        "who": "Virgil van Dijk",
-        "meta": "CB · Galatasaray interest",
-        "fee": "low/free",
-        "p": "Low",
-        "mentions": 1,
-        "source": "Read Liverpool",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGxHQ3VMd2RzQUhSNUFxYlRXdGdyV3NfUUlEME56cnpKY1BQSF81Q0JOWUdmdmphaWJxMlZKZElsbzRoX3VjYVluVnhZeEtsYi1QaDlLaHhuVGpmYkhfT2JkR1dmbTZjYy13S2ZYZTl0ZklwQTBjSFVlbElxNHROT19zUE5SY19nZkJ1NzJpRmlPZXBCVnhhdU56UVh3VkxkdHB0TXUyTTFqNVBZOW5ibmFR?oc=5",
-        "date": "2026-12-10",
-        "active": true
-      },
-      {
-        "who": "Kostas Tsimikas",
-        "meta": "LB · exit weighed",
-        "fee": "undisclosed",
-        "p": "Low",
-        "mentions": 1,
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KZVJBajVfM0MzTE9yVUFsTEUxV3FmMG8za3NOTXg5ZXYxM0lBQ1luZU15NFFoVmUwX24wUTZDYkNsV2pBNGw5bEY3NXhjbWRJd3hjeWlfQVVseDVCMTdBaTdGLXdZVDcw?oc=5",
-        "date": "2026-12-09",
-        "active": true
-      },
-      {
         "who": "Curtis Jones",
         "meta": "CM · Inter Milan",
         "fee": "~£35m",
+        "p": "Medium",
+        "mentions": 0,
+        "active": false
+      },
+      {
+        "who": "Alexis Mac Allister",
+        "meta": "CM · Real/Atlético links",
+        "fee": "undisclosed",
         "p": "Medium",
         "mentions": 0,
         "active": false
@@ -468,16 +440,20 @@
         "active": false
       },
       {
-        "who": "Milos Kerkez",
-        "meta": "Exit link · auto-detected from news",
+        "who": "Rio Ngumoha",
+        "meta": "RW · Bayern keen",
         "fee": "undisclosed",
         "p": "Low",
-        "mentions": 1,
-        "source": "Empire of the Kop",
-        "url": "https://www.empireofthekop.com/2026/12/10/liverpool-shouldnt-have-let-robertson-leave-this-summer-judging-by-what-fans-are-saying-about-kerkez/",
-        "date": "2026-12-10",
-        "active": true,
-        "discovered": true
+        "mentions": 0,
+        "active": false
+      },
+      {
+        "who": "Kostas Tsimikas",
+        "meta": "LB · exit weighed",
+        "fee": "undisclosed",
+        "p": "Low",
+        "mentions": 0,
+        "active": false
       }
     ]
   }
