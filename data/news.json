@@ -1,17 +1,116 @@
 {
-  "updated": "14 Dec 2026 20:27 UTC",
+  "updated": "15 Dec 2026 18:32 UTC",
   "count": 30,
   "items": [
     {
-      "headline": "Wirtz a ‘shining light’ despite Liverpool's home form",
-      "summary": "Liverpool's Anfield form worrying but Wirtz is a ‘shining light’",
+      "headline": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+      "summary": "Forward has been out since April after rupturing tendonVan Dijk and Gravenberch to miss Bournemouth tieAndoni Iraola has said Hugo Ekitike is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek",
+      "source": "The Guardian",
+      "credibility": 9,
+      "relevance": 100,
+      "rank_score": 94.5,
+      "date": "2026-12-15",
+      "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
+      "rank": 1
+    },
+    {
+      "headline": "LFC injury update: Virgil van Dijk, Ryan Gravenberch and Wataru Endo - Liverpool FC",
+      "summary": "LFC injury update: Virgil van Dijk, Ryan Gravenberch and Wataru Endo Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 90,
+      "rank_score": 90.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZFFscjF2YnFWeU5EQkh2NGpDb1BkVHI0RHRSYlV1NndvcExMTFZ2dHZMNmgxYVZsYXRxOFR4Y0VDOVRQeDlwN0RoX2hOTF82VE5ncGdMMVFTc0J6cElwN24ya3hSYlctaFlNRXRoQk8wTGpNMzJtT0l2QWZRZENoejZ5RXVZaUxDSUxNdUp0b1d5YU9RSE4tWDJYeWZScDNO?oc=5",
+      "rank": 2
+    },
+    {
+      "headline": "Why Liverpool and Iraola must restore Anfield fear factor",
+      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
       "source": "BBC Sport",
       "credibility": 10,
       "relevance": 85,
       "rank_score": 85.0,
-      "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/sport/videos/cmreg413lpr3o?at_medium=RSS&at_campaign=rss",
-      "rank": 1
+      "date": "2026-12-15",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
+      "rank": 3
+    },
+    {
+      "headline": "Andoni Iraola says Liverpool ‘working’ on potential transfers but will avoid short-term fixes - The New York Times",
+      "summary": "Andoni Iraola says Liverpool ‘working’ on potential transfers but will avoid short-term fixes The New York Times",
+      "source": "The New York Times",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlFpTndYUUJ0OUw3YTBMdXhXSVRBWl9iQkVKVVdqWUQxZHI3Z2p3ZG5CbU94REVtMXY4VGNjMnhPSGxUcl8wTHAzclYybVF4TjFuYWVYZWNVVFV1QVlTYm9PbmtvRWpTVk93NkVqeThrMlN3bEQxMWxxN1ZNSm0tbmN6b3JDZGpZVXNkbThaaUdsbi1kQkQtTjlR?oc=5",
+      "rank": 4
+    },
+    {
+      "headline": "Andoni Iraola's update on Conor Bradley, Hugo Ekitike and Giovanni Leoni - Liverpool FC",
+      "summary": "Andoni Iraola's update on Conor Bradley, Hugo Ekitike and Giovanni Leoni Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVHJVM2t5UzhFM1JxcmVBX2N1akJhU21XOURxaWgxRjFONkdOUmFaT2dSNTk3OVpTR3JhV0pfd2VaWHdTU21zLUtBRW1nTm9GaFNhbEtBOWluaXB4Y2Q1T08yLTFsdVhJMmtTVFZ5OGEzejRSLU5PM0ozUm5vV2hhTXJCTl9LVjVxck9SODQ4bzdWR0xUZFRLcE5ySXB0YkFMb3cxRVZR?oc=5",
+      "rank": 5
+    },
+    {
+      "headline": "Andoni Iraola press conference: Carabao Cup 'opportunity', Bournemouth, Anfield and more - Liverpool FC",
+      "summary": "Andoni Iraola press conference: Carabao Cup 'opportunity', Bournemouth, Anfield and more Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN1pYZndrVzU0ZVpGcG42Yk5ZbWpabHllWG91aWttdHJ6MXFZT1ljVE4tTFV3MklGVk9MMHVfTjgwMWNjS1UxSjNtcElvbTRSUVVRRzZBNjFiME11Njd5RnV6OWw2TzhyMVVDTjdVX09temVNcmF4Rm9uYzY5dUM4Skk2dk9rWTdHUXVZT0xVMXByLVJEWHc?oc=5",
+      "rank": 6
+    },
+    {
+      "headline": "Why Liverpool and Iraola must restore Anfield fear factor - BBC",
+      "summary": "Why Liverpool and Iraola must restore Anfield fear factor BBC",
+      "source": "BBC",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ab2pqQnhiNGc0SEtUZ1ZRV2t1cXJ3VzVIbk9yNGczREZLOUNGbFlxUFNySndrMjhqN25ZaXFqN25qSGdkVjJOUk1TU19CT1B1WU5EbllSei1WT1BRcTk2SHVJamRwWVYtS25B?oc=5",
+      "rank": 7
+    },
+    {
+      "headline": "Liverpool boss Andoni Iraola calls for players to get month off as European governing bodies agree welfare deal - BBC",
+      "summary": "Liverpool boss Andoni Iraola calls for players to get month off as European governing bodies agree welfare deal BBC",
+      "source": "BBC",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zN2NMRk9vZTNzSHp5c2RubDFULWNRT3U5MnRGbmRMbGJUQTRGV1FsMWZTSGQ0TXZNXzBDVEhvRkJUbUNpZU5jTldKb0o0SXAtNUhyVExKUVdXREtPNWFab3JfODFCMEtR?oc=5",
+      "rank": 8
+    },
+    {
+      "headline": "Andoni Iraola confirms triple Liverpool injury blow ahead of Bournemouth clash - Read Liverpool",
+      "summary": "Andoni Iraola confirms triple Liverpool injury blow ahead of Bournemouth clash Read Liverpool",
+      "source": "Read Liverpool",
+      "credibility": 10,
+      "relevance": 85,
+      "rank_score": 85.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQem02RzB5dmd0TTNRM1lLdUpuQVJ0VFpYMk4tWHRFUVZKZk5xUkZNeFR4ZHdlTXpZZ1RSWEFFOG9KWGpCZk0xT1BVUWNJTDhfS0VKVzREYWg5SVBPazJoWlU4RGVPUldFR3dZSkxMSWhaanE2X0JQcVN6bnFpVkpkcUthQTQwNjZzckdpMkhEN1c2akZZMHd1YVRXVkx1UlR1Q3Q0YlZLMU42aThQemFELWdjN0xMejNuUWNj?oc=5",
+      "rank": 9
+    },
+    {
+      "headline": "Andoni Iraola Liverpool press conference RECAP - Virgil van Dijk and Ryan Gravenberch injury news",
+      "summary": "Andoni Iraola will be speaking ahead of Liverpool's Carabao Cup quarter-final against Bournemouth at Anfield on Wednesday evening",
+      "source": "Liverpool Echo",
+      "credibility": 7,
+      "relevance": 100,
+      "rank_score": 83.5,
+      "date": "2026-12-15",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/iraola-liverpool-press-conference-live-35058110",
+      "rank": 10
     },
     {
       "headline": "Liverpool transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
@@ -20,9 +119,9 @@
       "credibility": 9,
       "relevance": 87,
       "rank_score": 82.2,
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN0xSQ1gwWDFfSVQyZUU2Ul8zaEplajRXbkN4bWFxNW9rMkNmbWFMQmxfWWpMemdnV0h6VGdzQnZaY0pFQ2xIVEV2RDNvcVN0TS1LZ2tHbEZKeDV4RFpOcTRHRlBGdjZhVXpfdHJPUGVfd04tckg3Q2pDWW1CdHNjS3psSGRtSlZ2cUREdzR2SXRZWjlBT0I1WTdVeFpWbUtVSkJYWkhVMmxUcTBwelR1NlNETUhjakFxYkdja0dUMmVHWFhfRTdfcG4yZVlvbnhNbTRNY2YyV1llY25qdVhybGh2eFh1T2J4SnpzU0FKcw?oc=5",
-      "rank": 2
+      "rank": 11
     },
     {
       "headline": "Liverpool's goalscoring problems prove costly for Iraola",
@@ -33,73 +132,73 @@
       "rank_score": 82.0,
       "date": "2026-12-12",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
-      "rank": 3
+      "rank": 12
     },
     {
-      "headline": "Andoni Iraola press conference | Reaction to Liverpool 0-0 Leeds United - Liverpool FC",
-      "summary": "Andoni Iraola press conference | Reaction to Liverpool 0-0 Leeds United Liverpool FC",
-      "source": "Liverpool FC",
+      "headline": "Players need 'one month of holiday, one month of pre-season'",
+      "summary": "Liverpool manager Andoni Iraola calls for more time off for players",
+      "source": "BBC Sport",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTVSbDY3Sk5GeV8xZ3dHbkVabjJlN1MySUg5aVFZTUJDTzh0c2dkOEdlcEhPRkhZbDVEZjlnMWd5RERyMktzZ1plVVlPRy1CRGFySUdmenFrd3FqV1RLZXQ0QWpnUllkQ1VnWHdvMW1SZERoQllZa3lwSWJlU1lnYWxJUXFfQjBtZ2JuRzNCdGlPODBh?oc=5",
-      "rank": 4
+      "date": "2026-12-15",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5k408zyno?at_medium=RSS&at_campaign=rss",
+      "rank": 13
     },
     {
-      "headline": "Andoni Iraola's post-Leeds press conference - Liverpool FC",
-      "summary": "Andoni Iraola's post-Leeds press conference Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 80,
-      "rank_score": 80.0,
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3dsWmw2SWpZTUIwWXEtaTg2bGxaZXZPVFZ0TUQtdUVicDRUM2Nud0p6SjB0ZkdmSEJCS2xIcGMxQjFDdUhOVjNnMGJXbFNScjlMSG9uWG1VWV9ldkVvT1lXMFpxNWRBR1cxaVRMNE9MaDNGbVdYTWlSYVotOEhZNw?oc=5",
-      "rank": 5
-    },
-    {
-      "headline": "Tuesday: Watch Andoni Iraola's pre-Bournemouth press conference - Liverpool FC",
-      "summary": "Tuesday: Watch Andoni Iraola's pre-Bournemouth press conference Liverpool FC",
+      "headline": "Watch Andoni Iraola's pre-Bournemouth press conference on demand - Liverpool FC",
+      "summary": "Watch Andoni Iraola's pre-Bournemouth press conference on demand Liverpool FC",
       "source": "Liverpool FC",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
       "date": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbTNvT2NVNGtsZmdUcUgwbmN1NHk3a3lXd09ROVMtbGo2X0lwRUhyd0pNbUFDZXhRUVhudTVYeldXd1RMWktrRGhXMXo1UUlaMlR1UDFwMzRSWndMTExqSl9NcTRaNzg5U25HT3p1Q1NGaUdOWHB0S1R2S0pHRkhMQ1dwR0g3YkNrbERGOUJRbnpWMHdnVHo3eDZ2MzlMQQ?oc=5",
-      "rank": 6
+      "rank": 14
     },
     {
-      "headline": "Liverpool 0 Leeds 0 – More frustration for Iraola? An opportunity missed for Farke’s side? - The Athletic - The New York Times",
-      "summary": "Liverpool 0 Leeds 0 – More frustration for Iraola? An opportunity missed for Farke’s side? - The Athletic The New York Times",
-      "source": "The New York Times",
+      "headline": "Andoni Iraola press conference: Liverpool vs Bournemouth in Carabao Cup - BBC",
+      "summary": "Andoni Iraola press conference: Liverpool vs Bournemouth in Carabao Cup BBC",
+      "source": "BBC",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlRmT282T0NpbENGMUlZU2tVaVBBdFh0emFNOTVDS01qeWJNVkRXQ0tKUHhYSzdJMmtiazZmV21MS0ZoVjFwLTl6eEplZ1Q2bGdfejk5UWljaTA0SjRoM3lvQ3hVa0RIM2hmV0VRS2NSRko4TjN5cVdaUVlOVWp3RGMwOWdSOWZpMTd5Y2doZXFEaXczSGNkS2M3aG41Tms?oc=5",
-      "rank": 7
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSmdkajk1ZVQweEI1S2FtN0hzLUhoVG9YcWQ5RXZOR3c0V1RMT3JuRmdNMXVzeWVNZEZGczZId0pzbUFzelZ6RHZidE5zSTFKaHJjemZkcFdnWW1zYzhhc0M3NG4xUGlFT0VtOGVQUnd2NmRzSFlGSThqV3lvb0REb2tCcE0wZDJkZDdlZTFSMWNLcExqdE16ODhVc0duZHhaemdpeURsMkpCY0N1Y3d5ZE5ZSnJYbzUtVGF6VmptTEREc05WOE9tVWxTa2tybU1IOTZobG9xTDhUUUs0UnI4c01FWWpSNjgyTjRYMGdHT3BZZw?oc=5",
+      "rank": 15
     },
     {
-      "headline": "Liverpool’s forwards need to rediscover their clinical edge after another Anfield shutout - The New York Times",
-      "summary": "Liverpool’s forwards need to rediscover their clinical edge after another Anfield shutout The New York Times",
-      "source": "The New York Times",
+      "headline": "Liverpool fans will absolutely love Fabrizio Romano’s latest contract extension update - Read Liverpool",
+      "summary": "Liverpool fans will absolutely love Fabrizio Romano’s latest contract extension update Read Liverpool",
+      "source": "Read Liverpool",
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMU9GMTJiRUJzMERyY3lZQnpDNHhpTU1BWXp1b1J0b28tTGtCbTFVNV9NS2xZSlFjejVnMEJRUi1ndEJKTjM3M215Q1dXeldNdWc4aWVLUnJCVTFteHVpc25jaUVTdmhobzZMZE5IbWtkWE1xaThMdFpXQ09vcVFacFhzRE5LOGNQOUVuVjQ4ODQ?oc=5",
-      "rank": 8
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUVJPVzBwakNPYTB6d21xWlN3T2lEX2FwQ09hd1lLY2JsS0xxNXlxU21KbFlLd2xhZUVnV3A5NTlUZXFuZTg0b3d1aDZaeEFkVHVtYW1ZUHdBdlZlNE9xTDBCRVdDaVZ2amdzNzdjd21XUjlzdkRjM2lrNndNZnczOTFFMWNjLTBlYlpmUF9pWjZwZnZROHFtVE96RllCN1U4eFZxM2NMUnhTdERWY1doR09zd3F4M0tRYk84?oc=5",
+      "rank": 16
     },
     {
-      "headline": "Premier League: 10 things to look out for this weekend",
-      "summary": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on ForestIn previous years Fulham could rely on Harry Wilson to take down Brentford. But Wilson left last summer and Álvaro Arbeloa ",
-      "source": "The Guardian",
-      "credibility": 9,
-      "relevance": 82,
-      "rank_score": 77.5,
-      "date": "2026-12-11",
-      "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-      "rank": 9
+      "headline": "Van Dijk, Gravenberch, Leoni - Liverpool injury news and return dates after new blow confirmed",
+      "summary": "The latest Liverpool injury news ahead of the Carabao Cup quarter-final against Bournemouth at Anfield on Wednesday",
+      "source": "Liverpool Echo",
+      "credibility": 7,
+      "relevance": 95,
+      "rank_score": 79.3,
+      "date": "2026-12-15",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/van-dijk-gravenberch-leoni-liverpool-35059130",
+      "rank": 17
+    },
+    {
+      "headline": "Andoni Iraola gives Virgil van Dijk and Ryan Gravenberch update as hidden Liverpool injury emerges",
+      "summary": "Andoni Iraola was speaking ahead of Liverpool's Carabao Cup quarter-final tie against Bournemouth on Wednesday",
+      "source": "Liverpool Echo",
+      "credibility": 7,
+      "relevance": 95,
+      "rank_score": 79.3,
+      "date": "2026-12-15",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-gives-virgil-van-35058717",
+      "rank": 18
     },
     {
       "headline": "Liverpool 0-0 Leeds: Anfield crowd show frustration as Andoni Iraola's side held to goalless draw in Premier League - Sky Sports",
@@ -110,51 +209,18 @@
       "rank_score": 77.5,
       "date": "2026-12-12",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWjA1VWdVU2xhWUNVV0U5b19STHdYdHEyWnFoQVEyYlFHaXgycGEwMl9fdUtIZXZTU3BaN0toX2w1cVVzbDVzUU44M0MwQWROd2NuaFZPdUo2U0lPQUg4ekp4dmtzWnpweDNnNDhTSzlHU3M2ZEFjWXlYblNCYThrd3dENFlfY0NPWkVWS3J6a2dEbmtKdjV5QWI5LWRrV3hkM21RSW1UM2lMRi1EMHozLS1JOXRNaXB0aFdOSDAzSmwzZXkwSVMzanRtclU4OUNlRmVJX3lsa0x2VXhkTmI4aVk5dGx6UVpGbEZZTW5fU2NKM1pG?oc=5",
-      "rank": 10
+      "rank": 19
     },
     {
-      "headline": "Resurgent Wirtz named Premier League player of month",
-      "summary": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
+      "headline": "Wirtz a ‘shining light’ despite Liverpool's home form",
+      "summary": "Liverpool's Anfield form worrying but Wirtz is a ‘shining light’",
       "source": "BBC Sport",
       "credibility": 10,
       "relevance": 77,
       "rank_score": 77.0,
-      "date": "2026-12-11",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
-      "rank": 11
-    },
-    {
-      "headline": "Tiredness? Isak? Midfield balance? The key questions for Liverpool and Iraola on the pitch - The Athletic - The New York Times",
-      "summary": "Tiredness? Isak? Midfield balance? The key questions for Liverpool and Iraola on the pitch - The Athletic The New York Times",
-      "source": "The New York Times",
-      "credibility": 10,
-      "relevance": 77,
-      "rank_score": 77.0,
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaklKYV9NOUE0ZENkSjdlbDlGcEhOaW9UUlJxNEx5aDBqU2tjUzhOY3BHOWhvQXY5aW9fZFNQZWZ6QjlHNW50YzhpRnpaTW5qQWZxdVNmOElRQXZYM1RVa0pBbHEteFIyb3NlNEM1eUxJREJlX195bk04YVV0OXNIaWlRY1dVcFlJTV9oRGloVllLNXdtbDMxOGt2MEJIYlU?oc=5",
-      "rank": 12
-    },
-    {
-      "headline": "Liverpool's Iraola calls on players to step up amid injury, suspension woes - Reuters",
-      "summary": "Liverpool's Iraola calls on players to step up amid injury, suspension woes Reuters",
-      "source": "Reuters",
-      "credibility": 10,
-      "relevance": 77,
-      "rank_score": 77.0,
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUZPUF9OcjVvc3ZnZWdVbFdwV1pka1UyQUFRc1hEWExhV0FOVU1DZXlSWUtqSFNuSWMzUDhOQnBZMnp6X21rbl9neEViSWwyU2N4cDFMWDhnLUx3VEZ3Rkg4YnliZWdwM1RNSWZpclFsTXZTN3czT2VYLTd3VHVWQjR2TElLTzFPMUkwSkZHSkc1TWdsWVBXeE1WalNtOGRaYUJycHJjUExRUDZXeHU5MXhsMnJaUy1C?oc=5",
-      "rank": 13
-    },
-    {
-      "headline": "Florian Wirtz named Premier League Player of the Month in November - Liverpool FC",
-      "summary": "Florian Wirtz named Premier League Player of the Month in November Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 77,
-      "rank_score": 77.0,
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmhCQkRTeDZHWmJYeW42Q19FdnpGY3RiYTFOYmt5WlN2cGlCazNZaFU1MHlGSWp2QVFjSGRtNlZmNnJJZ0JtS1NoS1pPS2VjVUtfMDFGSHlkT1YyWHJ6aTJrcl8yQzQ0UzQ2YS1PSVFsWk5RWlYtRmZNenVubl9WQWt2WVJDeHVGTDVudm1IcjVFZDdqZmJjenVtakR0T3N1?oc=5",
-      "rank": 14
+      "date": "2026-12-12",
+      "url": "https://www.bbc.co.uk/sport/videos/cmreg413lpr3o?at_medium=RSS&at_campaign=rss",
+      "rank": 20
     },
     {
       "headline": "Liverpool / Leeds United - Premier League - Anfield, Liverpool - Liverpool FC",
@@ -165,7 +231,7 @@
       "rank_score": 77.0,
       "date": "2026-12-12",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEdveGtMWmR5S1ZubHNNeTZ2WFRDRGJULTNoZWVFdWpTLWpYY0RWYjA3R0QzUEhCRnJNM0R1TGJRMXQyMDhGbkZERkVyZ1VjaHJhQzJDT3lrLWJIZnQtU1o1cHpxY2tlZS0xUVZZUWVPcmN5R2dGQkh3WmRtSkdQSUZWQ1ZoeUwwOEhnS1QwYlFWRUF2dy1FeFoxMTdaOTBsODVDbA?oc=5",
-      "rank": 15
+      "rank": 21
     },
     {
       "headline": "Injury update | Cody Gakpo and Ryan Gravenberch latest ahead of Liverpool v Porto - Liverpool FC",
@@ -176,7 +242,7 @@
       "rank_score": 76.0,
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREtjOWJFY2dpdkJjVHJLQkF3M2NIbzFneDlrT1RzSjUxaktGQndUbkxZcDA1MFpPNXA2SzRLLWs4dWVxMUNiZE56V2VWZ3BwNTdreTRaenZzbkNpeFdJZ294b2cyRTZPRzVmRl9haldCV3ByMjNaRnZ2a2wycnNES3VSaWVXY1J3WndR?oc=5",
-      "rank": 16
+      "rank": 22
     },
     {
       "headline": "Andoni Iraola provides Virgil van Dijk injury update after Liverpool 1-2 Porto - Read Liverpool",
@@ -187,51 +253,51 @@
       "rank_score": 76.0,
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGxHQ3VMd2RzQUhSNUFxYlRXdGdyV3NfUUlEME56cnpKY1BQSF81Q0JOWUdmdmphaWJxMlZKZElsbzRoX3VjYVluVnhZeEtsYi1QaDlLaHhuVGpmYkhfT2JkR1dmbTZjYy13S2ZYZTl0ZklwQTBjSFVlbElxNHROT19zUE5SY19nZkJ1NzJpRmlPZXBCVnhhdU56UVh3VkxkdHB0TXUyTTFqNVBZOW5ibmFR?oc=5",
-      "rank": 17
+      "rank": 23
     },
     {
-      "headline": "England star joining Liverpool? Fabrizio Romano confirms surprise news - Anfield Watch",
-      "summary": "England star joining Liverpool? Fabrizio Romano confirms surprise news Anfield Watch",
-      "source": "Anfield Watch",
+      "headline": "Fabrizio Romano discusses Liverpool-Koni De Winter transfer links - DaveOCKOP",
+      "summary": "Fabrizio Romano discusses Liverpool-Koni De Winter transfer links DaveOCKOP",
+      "source": "DaveOCKOP",
       "credibility": 9,
       "relevance": 80,
       "rank_score": 75.6,
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHU5aHlsa25JVk5pVXQ3Vmpxa0xIYVhGMlNZTXk3bFNNYkNncV9hQjBJYmlEQnJOU3lNa3BVOUhiOFpMYjRaTzlXUlMyeEhPd2dkUlpQdEVWdllQRmNxVUtZNXhoVnpjWlBodF9ER3hKM3JvZTBkRHRjNG0weDNFTEFrNW05TmZLSVo0TnBuay1ITERjNEZKWEg2WDBGQy0zWEVUcXRRZUE1YmhuaGdQeUVyajl1TW1TNmVZ?oc=5",
-      "rank": 18
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ241bWJ5Y2g4Nmd4WnNOVXBSQnhhQmdRbEZPLU5qUjI0TUwtSkZ0SG15X3pFVmM5ckFpZkhwbE1ibGZmVUd6c01YVmk4ekNXeFBNX1p0dEU5V1k0WmE3c0E2MUZsWWdXN1FLWXYxY0FneDY0cXBoVUZoTVJhQWZlNGhCdHNUX0txcGR1MEVNNTdFYzd2eVllWDBhb2h2OFp2Q1M1cHBxbTZLUQ?oc=5",
+      "rank": 24
     },
     {
-      "headline": "Fabrizio Romano reveals the chances of Trent Alexander-Arnold returning to Liverpool - Anfield Index",
-      "summary": "Fabrizio Romano reveals the chances of Trent Alexander-Arnold returning to Liverpool Anfield Index",
-      "source": "Anfield Index",
-      "credibility": 9,
-      "relevance": 80,
-      "rank_score": 75.6,
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVpSYWNNQnkzSU5LSHJIYzE3eUpiVm40NDZhSmFyN25GWDBwNF8tclZ4dGlXVHN1a0dpbnV1aVRSbF9lTHVNVlhIZncybko5c2M4TXBVRjNucWVycG1pZ0tZbzFZV3BPN1h1bFoyTEJOa3lJc1hzM0hwQ2tKdm0wT184VGUyMW9BT2JrLWxlZjI3eDB2SWVCa010S0UydVhzbDJrUVdTdUp3cnhGLXZBVUU4dlI4dUhVOVhrOUh3?oc=5",
-      "rank": 19
-    },
-    {
-      "headline": "Van Dijk, Gravenberch, Leoni - Liverpool injury news and return dates before Bournemouth",
-      "summary": "The latest Liverpool injury and suspension news ahead of the Carabao Cup quarter-final at home to Bournemouth",
+      "headline": "Ronald Araujo 'suddenly puts Liverpool move on ice' as FSG set for discount on £47m deal",
+      "summary": "Liverpool defender Ronald Araujo has featured in all bar one games for Andoni Iraola's team so far this season",
       "source": "Liverpool Echo",
       "credibility": 7,
       "relevance": 90,
       "rank_score": 75.2,
-      "date": "2026-12-13",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/van-dijk-gravenberch-leoni-liverpool-35049648",
-      "rank": 20
+      "date": "2026-12-15",
+      "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/ronald-araujo-liverpool-barcelona-transfer-35056977",
+      "rank": 25
     },
     {
-      "headline": "National media make Florian Wirtz and Alexander Isak points after 'infuriatingly ineffective' Liverpool draw",
-      "summary": "A look at how the national media reacted to Liverpool's goalless draw with Leeds United at Anfield on Saturday",
-      "source": "Liverpool Echo",
-      "credibility": 7,
-      "relevance": 90,
-      "rank_score": 75.2,
-      "date": "2026-12-13",
-      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-make-florian-wirtz-35049215",
-      "rank": 21
+      "headline": "The Irishman thriving in Norway after leaving Liverpool",
+      "summary": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
+      "source": "BBC Sport",
+      "credibility": 10,
+      "relevance": 75,
+      "rank_score": 75.0,
+      "date": "2026-12-15",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+      "rank": 26
+    },
+    {
+      "headline": "Liverpool v Bournemouth: Carabao Cup team news - Liverpool FC",
+      "summary": "Liverpool v Bournemouth: Carabao Cup team news Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 75,
+      "rank_score": 75.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3BpOHFrREUxU0REZkRkSmlPNXBLRDUtT1dDUWhOdUszUTlNa2djYlBPMjB6MHdndkhPMFBLOTg1ZkNvaWJqc1lJTDY2dkhwc2xWdlJZTWJSQUpESG92M0pVMkpSMlRPOGVRZUNQbHU1ZDBwV0FtUXpPVWNCRVhKd21ZZzI?oc=5",
+      "rank": 27
     },
     {
       "headline": "Watch U18s highlights: Blackburn Rovers 0-1 Liverpool - Liverpool FC",
@@ -242,94 +308,28 @@
       "rank_score": 75.0,
       "date": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbjRtYk80eDAxczQtTDBaY1AzcHNEbElxeWxKbzhmSU5qaFY4ZVJyaEFMTkhzcDhQYklqQ1pLNFlpV0EyZy1mWS11bDFCWk9PTzNMSnZUTS0weXgtcTIxMWJYZnNkYW5PUlFZSUJRMlhPTVJrQ2NKZldVM1RvR1lfVTA2VHJhZmlEckxrdkh3?oc=5",
-      "rank": 22
+      "rank": 28
     },
     {
-      "headline": "Behind the Badge: Jay Spearing on the best job in the world and mentoring young players - Liverpool FC",
-      "summary": "Behind the Badge: Jay Spearing on the best job in the world and mentoring young players Liverpool FC",
+      "headline": "When is the draw for the Carabao Cup semi-finals? - Liverpool FC",
+      "summary": "When is the draw for the Carabao Cup semi-finals? Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 75,
+      "rank_score": 75.0,
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1dTVlBFSWtHYy05UzEzZE4zM282UDlmM25IT19zNWlkZWc4ZFNSeEdieUlmdU43OVBhT0tTUHd6Z2stRnIzV2NYS1ZsN0VvUC0yRlpYWXg5NFA5QVdkdW4yVG9MTFEyZVZJQ2RNV2d0cFotQ2F2ZHhWS1lwNUFhbFFxQQ?oc=5",
+      "rank": 29
+    },
+    {
+      "headline": "Four Liverpool players nominated for FC 27 Team of the Year - Liverpool FC",
+      "summary": "Four Liverpool players nominated for FC 27 Team of the Year Liverpool FC",
       "source": "Liverpool FC",
       "credibility": 10,
       "relevance": 75,
       "rank_score": 75.0,
       "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2VTTl83REJPOEl1NmQwOHJNYWdXRWNWYUVqN2c5YVZHQjNvOHA5U2ViVzJHWXlxNFo2TWpWWFhlNlNwUHRrZXlsSTZnVHBGRlhzWnVJTm9yaUZuejlXMlB5NTVvTVFHemVzeFR3S0FaaUlUWmlJV0xFajMzdndBbHVyV3o3VlpDVE1vRHhxdHJjUFhKSnZVc0RYdFkzU3AwZG5CeGtIMW9pNUppbXJtbUwxTQ?oc=5",
-      "rank": 23
-    },
-    {
-      "headline": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
-      "summary": "Arsenal’s manager demands more from faltering side, while Liverpool head coach did not like what he saw from team Continue reading...",
-      "source": "The Guardian",
-      "credibility": 9,
-      "relevance": 77,
-      "rank_score": 72.8,
-      "date": "2026-12-11",
-      "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
-      "rank": 24
-    },
-    {
-      "headline": "Virgil van Dijk a doubt - 'Important players' out for Andoni Iraola's Liverpool ahead of Leeds clash - Sky Sports",
-      "summary": "Virgil van Dijk a doubt - 'Important players' out for Andoni Iraola's Liverpool ahead of Leeds clash Sky Sports",
-      "source": "Sky Sports",
-      "credibility": 9,
-      "relevance": 77,
-      "rank_score": 72.8,
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaDU3N2RYNkY4ajhaRkhaeEVkYmFlVzJNNmt3ZkJmTk1ZVDhRQXpNWnRrVk1KOElpSWdoUjVERXdCUVQ0QlAySGR6RHBKSjlGNGRhTVBqVXQzNEFCSm5hYlk2NEtheWxtYUxIZV9ZREttSTE1ZDJhLS1IZFBkQXA2cHdCZlpvOTlpWlI0c2U4aXlLYU5IQ2dYWW52NkVSSnVWMjBFN2NobTd5U3doWVRDVS13dWZ0VzVfWDF6QXJtOHhrR2QxM2doQ3RsbGJwNFNwVnlodg?oc=5",
-      "rank": 25
-    },
-    {
-      "headline": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
-      "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
-      "source": "BBC Sport",
-      "credibility": 10,
-      "relevance": 72,
-      "rank_score": 72.0,
-      "date": "2026-12-11",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
-      "rank": 26
-    },
-    {
-      "headline": "Liverpool and Chelsea battling to agree summer transfer now - Liverpool FC",
-      "summary": "Liverpool and Chelsea battling to agree summer transfer now Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 72,
-      "rank_score": 72.0,
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcS1za19qVzFoQi1UeG1IV1Q5eDRUUHY5WEZEVzZBUVRKMkdFOTI0YjhSU2p6SWZpckY1aUxTcWk5LWRaQzBNeFRBeDd1YWNncVRhYUEtNnByM0c5cWJHb3dyZ2pmc3F5a2pHVFdYa1dwaE5VUzVoaUYwZm9wS3ZYUWtsZkN3bVB3WTEzMGtCb2Y1VHNiajJr?oc=5",
-      "rank": 27
-    },
-    {
-      "headline": "Liverpool in January transfer window: Will Reds boost exposed squad? - BBC",
-      "summary": "Liverpool in January transfer window: Will Reds boost exposed squad? BBC",
-      "source": "BBC",
-      "credibility": 10,
-      "relevance": 72,
-      "rank_score": 72.0,
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94X05nQzRaYXlXNTM2OFF3cXFlZXJyajJ5TVlpb1l4U2czVHJxNUN3cmNfY0xkMWd5MFJraFA2OWJTTUd2akM2S1E4MmNDTW9COUxESWR1aXVpX0JnMFN2MUczazNlUEF3?oc=5",
-      "rank": 28
-    },
-    {
-      "headline": "Andoni Iraola: We have to use the frustration we're feeling and create a new momentum - Liverpool FC",
-      "summary": "Andoni Iraola: We have to use the frustration we're feeling and create a new momentum Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 72,
-      "rank_score": 72.0,
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS1IxazYyS2RQYldsaWpTQ0gxLWk4ZFBLM0puYmphTHVfRi04TEcyQTF2ZUNHUlJpdXY3U3FiVFUxYjJ6bTZicTdscmpGdzBnWGFVSG9TRFk0Q1dQYWVGRkJEUl9xSzZ4bk9NeVZDYVVtbFk5SDNRNm44SDMzTVVXc3lR?oc=5",
-      "rank": 29
-    },
-    {
-      "headline": "Andoni Iraola press conference: Leeds challenge, squad fitness, Porto response and more - Liverpool FC",
-      "summary": "Andoni Iraola press conference: Leeds challenge, squad fitness, Porto response and more Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 72,
-      "rank_score": 72.0,
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzZibzFDQ00xMEluT2llVFZOLTF3S3FjWFpSNXFPNHpQUjEweDFjRUJTNmQ5Y1JuRDVOVDFPMEdrQnBQRWFKVXIyS09VM1hlbVZwRUN1TEN3N1RrbEhGdEpIR1VkSE41STh3b1VzX3hTaWduLUt3UzltbHdYMUdNcWVvUDA1TGZMeVU5R0RBcnoyUEJJS3BPcFBBaERDMjdaQ2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXJGRWF0eWZzTDRHYU9pc1N5ZzR4dFJiR3FzaEZ6YWtZeDA2RlRCWUwzX0w5LUgxM2h5NzVaamQwdFVuOWdQN2xJV2xmTEJXbGRWNlZkQnRkc3RWX1NrUnY2YWhFMUo2WmxjWkJtSEJLOU1ucE4yZGtSX2FtMFlFVHRIZ3R0ZnkxdlVidVFoOWVzbUZaTzVB?oc=5",
       "rank": 30
     }
   ],
@@ -397,11 +397,11 @@
         "who": "Virgil van Dijk",
         "meta": "CB · Galatasaray interest",
         "fee": "low/free",
-        "p": "Low",
-        "mentions": 3,
-        "source": "Read Liverpool",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGxHQ3VMd2RzQUhSNUFxYlRXdGdyV3NfUUlEME56cnpKY1BQSF81Q0JOWUdmdmphaWJxMlZKZElsbzRoX3VjYVluVnhZeEtsYi1QaDlLaHhuVGpmYkhfT2JkR1dmbTZjYy13S2ZYZTl0ZklwQTBjSFVlbElxNHROT19zUE5SY19nZkJ1NzJpRmlPZXBCVnhhdU56UVh3VkxkdHB0TXUyTTFqNVBZOW5ibmFR?oc=5",
-        "date": "2026-12-10",
+        "p": "High",
+        "mentions": 6,
+        "source": "Liverpool FC",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZFFscjF2YnFWeU5EQkh2NGpDb1BkVHI0RHRSYlV1NndvcExMTFZ2dHZMNmgxYVZsYXRxOFR4Y0VDOVRQeDlwN0RoX2hOTF82VE5ncGdMMVFTc0J6cElwN24ya3hSYlctaFlNRXRoQk8wTGpNMzJtT0l2QWZRZENoejZ5RXVZaUxDSUxNdUp0b1d5YU9RSE4tWDJYeWZScDNO?oc=5",
+        "date": "2026-12-15",
         "active": true
       },
       {
