@@ -1,18 +1,7 @@
 {
-  "updated": "25 Dec 2026 04:49 UTC",
+  "updated": "25 Dec 2026 15:29 UTC",
   "count": 30,
   "items": [
-    {
-      "headline": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike - Liverpool FC",
-      "summary": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 95,
-      "rank_score": 95.0,
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFpPUnZ4dk5lOU8xQng0amRva2VIWXRrTy1URzVSNndsRGtEc05oSFI2Nk5zak5rYmNOU0p5OEdndVc1NXUzOUtJT3N4dm1tMTRxZ0NjTHdlZVg0c0lrOHp2Mk4yS25CQW1ONUZGYWdtSm56OU9YZXE0dzdfVDZyc3pfdGs1YmR4ZWFpV0hBT3pxdGsycC1WYndDV1Y4QQ?oc=5",
-      "rank": 1
-    },
     {
       "headline": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
       "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can doBy Opta AnalystHow good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in Jan",
@@ -22,7 +11,7 @@
       "rank_score": 89.8,
       "date": "2026-12-23",
       "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "rank": 2
+      "rank": 1
     },
     {
       "headline": "Liverpool transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
@@ -33,6 +22,17 @@
       "rank_score": 89.8,
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWWhwVTNOa3lKb0JMcjFzbjVISGs1NnZzZFV6RWd4VFhiTVQxU1Q0YktHbmxOVDUzNDhqUVlFYmdqWl9SQy11S3AwSVlyT2EzM1h5N2ZqUjhJQ0NRMk5YUVJYVTN3YnZGYWxleDNyRVRDbW1mRnBiRzFISzhQVnNseXM3TTBzREFFNFdRQ0VVNHFGVmNJOEIwbEZZZmU3emtTQkdrZUlqYVZzYk95dmlIR09vT3VKdWdLWTJHZ1puRG5kTTk1LW1hM29GZjRIMHlvMUlQQV9VSUhBbWpXbmlRLXNYTDgzeHlWM05PajZSX08?oc=5",
+      "rank": 2
+    },
+    {
+      "headline": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike - Liverpool FC",
+      "summary": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 87,
+      "rank_score": 87.0,
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFpPUnZ4dk5lOU8xQng0amRva2VIWXRrTy1URzVSNndsRGtEc05oSFI2Nk5zak5rYmNOU0p5OEdndVc1NXUzOUtJT3N4dm1tMTRxZ0NjTHdlZVg0c0lrOHp2Mk4yS25CQW1ONUZGYWdtSm56OU9YZXE0dzdfVDZyc3pfdGs1YmR4ZWFpV0hBT3pxdGsycC1WYndDV1Y4QQ?oc=5",
       "rank": 3
     },
     {
@@ -47,6 +47,17 @@
       "rank": 4
     },
     {
+      "headline": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "summary": "Hungary captain filled in at right-back against SpursHead coach ‘loves’ 26-year-old for his versatilityAndoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season",
+      "source": "The Guardian",
+      "credibility": 9,
+      "relevance": 90,
+      "rank_score": 85.1,
+      "date": "2026-12-25",
+      "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "rank": 5
+    },
+    {
       "headline": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
       "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading...",
       "source": "The Guardian",
@@ -55,7 +66,7 @@
       "rank_score": 85.1,
       "date": "2026-12-23",
       "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-      "rank": 5
+      "rank": 6
     },
     {
       "headline": "Fabrizio Romano drops Endrick bombshell catching Liverpool in its radius",
@@ -66,7 +77,7 @@
       "rank_score": 85.1,
       "date": "2026-12-24",
       "url": "https://www.empireofthekop.com/2026/12/24/fabrizio-romano-drops-endrick-bombshell-catching-liverpool-in-its-radius/",
-      "rank": 6
+      "rank": 7
     },
     {
       "headline": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
@@ -77,17 +88,6 @@
       "rank_score": 85.0,
       "date": "2026-12-23",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
-      "rank": 7
-    },
-    {
-      "headline": "Cody Gakpo wins Premier League Player of the Matchweek prize - Liverpool FC",
-      "summary": "Cody Gakpo wins Premier League Player of the Matchweek prize Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 85,
-      "rank_score": 85.0,
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjZxNUlOUTNLaWhudTdoT191c2hfaE9XWGFQUVczRkx6eGc5VFhKdkNzODNyd2htX2c3bzNKM19TcnRZcm90REEyVEJ5Z1ZBd2trOVV3M21ldGo5d0xhTnBpWkRaMzZtQ1RHWEdwT1lveEZlUFVGS1R1UXc1SE9OaTZlanA0YUR5VWJtOUU5N0pGbGxGSG02eQ?oc=5",
       "rank": 8
     },
     {
@@ -97,20 +97,9 @@
       "credibility": 10,
       "relevance": 85,
       "rank_score": 85.0,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTFTNElDUFVMdUN1WlpLV1BnZUZPcDc3Q1dabE42Q3ZyTXctaVVSVjRBTnlScndYZlBLUHR2UEFIamdzdmE0YUthakZEaXJsZGdGLUREQi0tckt6NGZnSlZqeHJ3S0szSmVqOTJmOUpfOEtYQzZVVDNwVXRZSUc0eFNYUXJ2SmFkY3c?oc=5",
       "rank": 9
-    },
-    {
-      "headline": "Liverpool's Gakpo voted Player of the Matchweek - Premier League",
-      "summary": "Liverpool's Gakpo voted Player of the Matchweek Premier League",
-      "source": "Premier League",
-      "credibility": 10,
-      "relevance": 85,
-      "rank_score": 85.0,
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORE1kckkyQUlIUmFQTjgyeWl6Qm1ENTVCM2tWR1ZLNWN5QnYzWmRaZXRKS3JFdEVfenRZa25MdXZZSzBEV2xuRTMtMk5tZGlSekVMd01CYVFLWk1ydmJLTDdRczdhZm45bk9Xa0lYbDQ5bWpKWGpzb3F6ZjZHLUUzREcwendVNHBRdGhpV21RcC1xdHZmS0M4?oc=5",
-      "rank": 10
     },
     {
       "headline": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
@@ -121,7 +110,7 @@
       "rank_score": 81.3,
       "date": "2026-12-19",
       "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
-      "rank": 11
+      "rank": 10
     },
     {
       "headline": "Liverpool 2-1 Tottenham: Premier League – as it happened",
@@ -132,7 +121,7 @@
       "rank_score": 81.3,
       "date": "2026-12-19",
       "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-      "rank": 12
+      "rank": 11
     },
     {
       "headline": "Julian Ward pushing for critical Liverpool summer signing with January switch off the table",
@@ -143,7 +132,7 @@
       "rank_score": 80.3,
       "date": "2026-12-24",
       "url": "https://www.empireofthekop.com/2026/12/24/julian-ward-pushing-for-critical-liverpool-summer-signing-with-january-switch-off-the-table/",
-      "rank": 13
+      "rank": 12
     },
     {
       "headline": "Fabrizio Romano drops important Rio Ngumoha update on Thursday morning",
@@ -154,7 +143,7 @@
       "rank_score": 80.3,
       "date": "2026-12-24",
       "url": "https://www.empireofthekop.com/2026/12/24/fabrizio-romano-drops-important-rio-ngumoha-update-on-thursday-morning/",
-      "rank": 14
+      "rank": 13
     },
     {
       "headline": "Liverpool favour Fajardo as new technical director",
@@ -165,7 +154,7 @@
       "rank_score": 80.0,
       "date": "2026-12-24",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
-      "rank": 15
+      "rank": 14
     },
     {
       "headline": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window - Liverpool FC",
@@ -176,18 +165,7 @@
       "rank_score": 80.0,
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONlJlbXZRWVVqWDNUVXM2VGhZTHhNbDE3UmgxN2J6OGtad3hvUlBwa3U5TlJwdkMwVk9FWF9vcFp0dUZCN2hrX0RmdHhBakxCVm0wcEZXcURFeURaTnhwdWlXTkRxbUt3RTFGUHJ6SFJLUEJ3T1U1bzNqallhT1IzVm1RNmNpLXRfWm9xdEU1WjRNZmlUWDVmTXhCWHpIcE5PS1k4UF90VTRiX3k0bFJGYjZST1hsUzV5NGhYZA?oc=5",
-      "rank": 16
-    },
-    {
-      "headline": "Liverpool working on first major January signing as new update revealed - Liverpool FC",
-      "summary": "Liverpool working on first major January signing as new update revealed Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 80,
-      "rank_score": 80.0,
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkFhWU9Pa1d4RDhWVWtFaDNSeEVTRDFoTUpNM2JMQlF3YXZhOXJFaTJyZUFDMHdsMEd1clh1cnp1N0JWQW1Ub3JxR3FUbmdKQ1RVY1JWM0ZQYjluaGktcXF6TzFsdkxscWRuakNSVURwM1ZYSHVzRkMxWWY5cFN4LXZKMmN2WGg0ZjRDWXhISFNZMnY3ZlJKejhIVVZWb1YzZUFjZnRDZw?oc=5",
-      "rank": 17
+      "rank": 15
     },
     {
       "headline": "Andoni Iraola press conference | Hull challenge, Christmas wish, striving for consistency and more - Liverpool FC",
@@ -198,7 +176,7 @@
       "rank_score": 80.0,
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1MtbFRhZkw4djdMcVRDcU1YMW1Fa2ZxRWlZWk9Fck1aV0J1eHE0ZEF0WFlSVXZ0eVpXZDJwNGdJUkdBVTQ4VXpvUTFjNDBxVGZ1YzB2enctT3h0S2ZZMkR5X3dFLWZuYkdFS1JRd2FNdzVPbENuUXJCck5POTE3NnQ2SEFsMHdPUzRFV2s4eHpQZw?oc=5",
-      "rank": 18
+      "rank": 16
     },
     {
       "headline": "Liverpool's injury list, suspensions and availability - Liverpool FC",
@@ -209,7 +187,7 @@
       "rank_score": 80.0,
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEZfSm5HN3Jub1gyVlNULVZJMW1YZ2puUk83bDU1RG5iV1hyS21qT3U3X3lrY00xa3J6QlQ1Y0VCOWJselVnVDhnWXp4amJtNjNkeU95dTlLOGkxMkVGVmpMXzd5MXVleVFrZXNOY3lNTE13R1d6YjFnR2p3T2ZVYkFudHVjOERxcGowSXRMaE5Dcm9E?oc=5",
-      "rank": 19
+      "rank": 17
     },
     {
       "headline": "Hull v Liverpool stats: Florian Wirtz milestone, Boxing Day record and more - Liverpool FC",
@@ -220,7 +198,7 @@
       "rank_score": 80.0,
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM0FuNkZkNlA4bWhEZk9lWXVuOUhqT21rTGtpT0dDWnRnMjJuVW1YS2xLMFA1Q0w1b2RXXzA2VmZxRFNVdDN0S05DTjhVeU1JeEFuTzdHX3l6T3VYX1dBZGdOcnBRYnIyaF9DT21JbWlBMFRSOWZ6ZHdqT0dfUG0zWWxzaklpM2xkZWJjWm93VUo5RlkxYnJ4Ym4xb3YxeXBsZXhUVw?oc=5",
-      "rank": 20
+      "rank": 18
     },
     {
       "headline": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch' - Liverpool FC",
@@ -229,9 +207,9 @@
       "credibility": 10,
       "relevance": 80,
       "rank_score": 80.0,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZjFDSTdDRm54RUp2QWpyLXc5ckNBdi1GY2hkaEdHOTlGQ1k5S1pUZVRHMmx3eEZERVl5SlpmZkFJNDZJXzhyTE0wd1Bpbm00Z0o3akpZbHdSXzNqSVdLUF9LMktvb2VFSmZLVzIzZXJjSlVLcWtlSVEyMzBoX19sVW9DRDBXb0lKajdVcEd4WQ?oc=5",
-      "rank": 21
+      "rank": 19
     },
     {
       "headline": "Alan Shearer sends Hugo Ekitike Liverpool injury warning and explains Alexander Isak struggles",
@@ -242,7 +220,7 @@
       "rank_score": 79.3,
       "date": "2026-12-24",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-sends-hugo-ekitike-35099477",
-      "rank": 22
+      "rank": 20
     },
     {
       "headline": "Iraola on Ngumoha contract, Van Dijk update & FSG future – Latest Liverpool FC News",
@@ -253,18 +231,18 @@
       "rank_score": 78.0,
       "date": "2026-12-23",
       "url": "https://www.thisisanfield.com/2026/12/iraola-on-ngumoha-contract-van-dijk-update-fsg-future-latest-liverpool-fc-news/",
-      "rank": 23
+      "rank": 21
     },
     {
-      "headline": "I block critics on social media - Kerkez",
-      "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
-      "source": "BBC Sport",
+      "headline": "Cody Gakpo wins Premier League Player of the Matchweek prize - Liverpool FC",
+      "summary": "Cody Gakpo wins Premier League Player of the Matchweek prize Liverpool FC",
+      "source": "Liverpool FC",
       "credibility": 10,
       "relevance": 77,
       "rank_score": 77.0,
-      "date": "2026-12-21",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
-      "rank": 24
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjZxNUlOUTNLaWhudTdoT191c2hfaE9XWGFQUVczRkx6eGc5VFhKdkNzODNyd2htX2c3bzNKM19TcnRZcm90REEyVEJ5Z1ZBd2trOVV3M21ldGo5d0xhTnBpWkRaMzZtQ1RHWEdwT1lveEZlUFVGS1R1UXc1SE9OaTZlanA0YUR5VWJtOUU5N0pGbGxGSG02eQ?oc=5",
+      "rank": 22
     },
     {
       "headline": "Cody Gakpo nominated for Premier League Player of the Matchweek - Liverpool FC",
@@ -275,7 +253,7 @@
       "rank_score": 77.0,
       "date": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1FlLVZMeENLZDBtZ3ZYZmk4V2tBN3RSVUZvbWNfMFJKVVVrUWdQSkxOLUYzczRQWTRfSlJZV1pvaFVEamZlMXdBV0VCbEhXd2JxMnNCY2RiTlNBNkRpSXAweXp5QTB6aG9NdXJjZ3ptbHNBQk1NRTVNTmNSeDgtUHJqV2xDWWdsSDk3cERQSUVZZkUzUnV5UVVzVHo?oc=5",
-      "rank": 25
+      "rank": 23
     },
     {
       "headline": "Premier League: Four fixture changes for Liverpool in February - Liverpool FC",
@@ -286,7 +264,18 @@
       "rank_score": 77.0,
       "date": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWs3dW53NHpEam41a19qQ2NIMjgta1FkNWU1dW9nSWphS0x4RVoyaDRSdjdOSlFLZ1FONnhHbkhJQmthU2RqbHdkZThRbENTRzZldVkyeXZoZXVqbVBHTE5adkhfcTY2VHpkV0RwV1pLcGZxcW1FbU9qZk9iTHBpcUliMjQzRldWbDctYVpTMmZVSmxlQllmTGhB?oc=5",
-      "rank": 26
+      "rank": 24
+    },
+    {
+      "headline": "Liverpool's Gakpo voted Player of the Matchweek - Premier League",
+      "summary": "Liverpool's Gakpo voted Player of the Matchweek Premier League",
+      "source": "Premier League",
+      "credibility": 10,
+      "relevance": 77,
+      "rank_score": 77.0,
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORE1kckkyQUlIUmFQTjgyeWl6Qm1ENTVCM2tWR1ZLNWN5QnYzWmRaZXRKS3JFdEVfenRZa25MdXZZSzBEV2xuRTMtMk5tZGlSekVMd01CYVFLWk1ydmJLTDdRczdhZm45bk9Xa0lYbDQ5bWpKWGpzb3F6ZjZHLUUzREcwendVNHBRdGhpV21RcC1xdHZmS0M4?oc=5",
+      "rank": 25
     },
     {
       "headline": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
@@ -297,7 +286,7 @@
       "rank_score": 76.5,
       "date": "2026-12-19",
       "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "rank": 27
+      "rank": 26
     },
     {
       "headline": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
@@ -308,7 +297,7 @@
       "rank_score": 76.0,
       "date": "2026-12-19",
       "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
-      "rank": 28
+      "rank": 27
     },
     {
       "headline": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more - Liverpool FC",
@@ -319,7 +308,7 @@
       "rank_score": 76.0,
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc052ZXcwVkVDMXd5aW1MMUVjWWREdnQxb2pza1BQNmZfRG9tOS1BVjhoSzBIcGRrVWdYVVNRb0NPcS1VLVhHVXl4WEhvMHZVUDBsSERlOU5NVEgybFZKS3Vzb2c3SDdMYm50U1ZpaVpkR25ZeVA3M3VzWGFjY2ZvcE5BOWpaZ0l0ZlhCNEctV3JmTlpyZE51Smo0RQ?oc=5",
-      "rank": 29
+      "rank": 28
     },
     {
       "headline": "Virgil van Dijk and Ryan Gravenberch injury update - Liverpool FC",
@@ -330,6 +319,17 @@
       "rank_score": 76.0,
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT2VVV0xvNjk5YXRvVEJTNExZQmFOdU5HbV9lRFA0NHgyZTRyY2p6RW84T1p0TmJ2U1ZlRjF3Q2VnN3ZiZmhqNVVZMlNPdlpCVzM3NHZuU191dE5mX0RUeGNpd0Q3RVRhQ24tenFfWkhFb0pIRFgtYUt6YldrRUtJd0ctR0pweG9uNExz?oc=5",
+      "rank": 29
+    },
+    {
+      "headline": "Virgil van Dijk unlikely to make Liverpool injury return against Tottenham, says Andoni Iraola - The New York Times",
+      "summary": "Virgil van Dijk unlikely to make Liverpool injury return against Tottenham, says Andoni Iraola The New York Times",
+      "source": "The New York Times",
+      "credibility": 10,
+      "relevance": 76,
+      "rank_score": 76.0,
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcWlETDRqOTgzUzRHZTNaUUlCdVNxeHpEZjM5NHM0R1VWaVJGa0dWc1ZnUTVrOVNteENseGRKMWFhSGo5NGJDSktVWndUaEg3ZHg1T0pDQW5Pd3p2NHBIa2dUY1Q2b0RINWhwVWZtWFpiVkxhcFpmYXMxczZNQllUY1lJVHJxZnF4ai1SdnlGRFpkNXZ3RlI1T1MzZkZxaXJMTXc?oc=5",
       "rank": 30
     }
   ],
@@ -412,7 +412,7 @@
         "mentions": 11,
         "source": "Liverpool FC",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTFTNElDUFVMdUN1WlpLV1BnZUZPcDc3Q1dabE42Q3ZyTXctaVVSVjRBTnlScndYZlBLUHR2UEFIamdzdmE0YUthakZEaXJsZGdGLUREQi0tckt6NGZnSlZqeHJ3S0szSmVqOTJmOUpfOEtYQzZVVDNwVXRZSUc0eFNYUXJ2SmFkY3c?oc=5",
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "active": true
       },
       {
@@ -420,7 +420,7 @@
         "meta": "CB · Galatasaray interest",
         "fee": "low/free",
         "p": "Low",
-        "mentions": 3,
+        "mentions": 4,
         "source": "Liverpool FC",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFpPUnZ4dk5lOU8xQng0amRva2VIWXRrTy1URzVSNndsRGtEc05oSFI2Nk5zak5rYmNOU0p5OEdndVc1NXUzOUtJT3N4dm1tMTRxZ0NjTHdlZVg0c0lrOHp2Mk4yS25CQW1ONUZGYWdtSm56OU9YZXE0dzdfVDZyc3pfdGs1YmR4ZWFpV0hBT3pxdGsycC1WYndDV1Y4QQ?oc=5",
         "date": "2026-12-23",
