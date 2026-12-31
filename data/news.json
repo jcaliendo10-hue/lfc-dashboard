@@ -1,7 +1,29 @@
 {
-  "updated": "30 Dec 2026 21:49 UTC",
+  "updated": "31 Dec 2026 05:11 UTC",
   "count": 30,
   "items": [
+    {
+      "headline": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+      "summary": "Villa led 2-0 but Tyrone Mings’ red card sparked a dramatic Liverpool comebackToday’s pre-match postbag is bursting at the seams with an email. “The 7-2 was a dark time. Almost hard to remember that Villa followed it up with a 5-0. Disgusti",
+      "source": "The Guardian",
+      "credibility": 9,
+      "relevance": 95,
+      "rank_score": 89.8,
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+      "rank": 1
+    },
+    {
+      "headline": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+      "summary": "On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night. Andoni Iraola was on the losing end of th",
+      "source": "The Guardian",
+      "credibility": 9,
+      "relevance": 95,
+      "rank_score": 89.8,
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+      "rank": 2
+    },
     {
       "headline": "Hull City 1-1 Liverpool: Premier League – as it happened",
       "summary": "John Egan scored a controversial equaliser after Alexis Mac Allister headed Liverpool in front“I figured that I’d get in early and say that this game has me very nervous,” writes Cormac Culkeen. “Not only are Hull superbly organised as a te",
@@ -11,7 +33,7 @@
       "rank_score": 81.3,
       "date": "2026-12-26",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
-      "rank": 1
+      "rank": 3
     },
     {
       "headline": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike - Liverpool FC",
@@ -22,18 +44,7 @@
       "rank_score": 81.0,
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFpPUnZ4dk5lOU8xQng0amRva2VIWXRrTy1URzVSNndsRGtEc05oSFI2Nk5zak5rYmNOU0p5OEdndVc1NXUzOUtJT3N4dm1tMTRxZ0NjTHdlZVg0c0lrOHp2Mk4yS25CQW1ONUZGYWdtSm56OU9YZXE0dzdfVDZyc3pfdGs1YmR4ZWFpV0hBT3pxdGsycC1WYndDV1Y4QQ?oc=5",
-      "rank": 2
-    },
-    {
-      "headline": "Aston Villa v Liverpool: Premier League – live",
-      "summary": "⚽️ Premier League updates from Villa Park | Clockwatch⚽️ Live scores | Latest table | Top scorers | And email ScottToday’s pre-match postbag is bursting at the seams with an email. “The 7-2 was a dark time. Almost hard to remember that Vill",
-      "source": "The Guardian",
-      "credibility": 9,
-      "relevance": 85,
-      "rank_score": 80.3,
-      "date": "2026-12-30",
-      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
-      "rank": 3
+      "rank": 4
     },
     {
       "headline": "James Pearce reveals when Liverpool star is expected to return from injury - Anfield Index",
@@ -44,7 +55,29 @@
       "rank_score": 80.3,
       "date": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYTQ5UEVIWTBVY1lXZm44OUNvMFhaT0ZadHZzY2pQTUhDUjMxR05jMmdlQ3hYQXhrUGFULXZzbkNETTVmUzJERFc3ak90eUtzZ1EwZjZkZWlELTh2SlFXaGJ2cEJFN0h2c2RkTzBhR3pEd3Z3cjR2R1lzYWdNa0NwT2ppYzFONUJNaE16STlJVXhZR0FwMFZKZ184Y1ZuTEM2cHdMdWxES0xqc1ZlUDBScA?oc=5",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "headline": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+      "summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park i",
+      "source": "BBC Sport",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-30",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+      "rank": 6
+    },
+    {
+      "headline": "Andoni Iraola post-match interview - Aston Villa 2-5 Liverpool",
+      "summary": "Liverpool head coach Andoni Iraola post match reaction to his sides stunning come back win against Aston Villa scoring five second half goals.",
+      "source": "BBC Sport",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-30",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o?at_medium=RSS&at_campaign=rss",
+      "rank": 7
     },
     {
       "headline": "Konate on Liverpool exit and wanting to become best in the world",
@@ -55,7 +88,7 @@
       "rank_score": 80.0,
       "date": "2026-12-29",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
-      "rank": 5
+      "rank": 8
     },
     {
       "headline": "Liverpool to add new striker in January after transfer meeting - Liverpool FC",
@@ -66,7 +99,7 @@
       "rank_score": 80.0,
       "date": "2026-12-30",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1lwZVFBd0g3NHdwX0phNmdWaWJmNHhQSjN3RnJjY1psSkpRc2RZSTludmhWcjFMc3NiMnRPaERMbGxTTlMxalhsX2YwY21CYXBKNUZXc3pFei1ESm5KbldoUnNLcHN0a0dNSWJpal9wV3pKOThzR1M5amVLWU90ZF84dzNlUUhOWWpKYVBJUW5GRlZtb1pWVjZFOA?oc=5",
-      "rank": 6
+      "rank": 9
     },
     {
       "headline": "Liverpool on red alert as Brighton make huge Yankuba Minteh transfer decision - report - Liverpool FC",
@@ -77,7 +110,18 @@
       "rank_score": 80.0,
       "date": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDNBRXpmMUVTQXl3OEFjbGFtTkFsX2pXOUtkU0ZoWkwtUno2Q1NpVDVMZHFMMHQ2aGdTZVVDYUV2S19XU09hb0NTM0FuQWhIeVA0SWZXU1FFR3JVSjNFME5qRWg5cFJEQmZ0SmtXdlBZVWwteVhUQUM4UjFBVGR0SjJseWowcnFRMHl6bTQtSzhJSHBwSjkzRjZ4NUgxMzJMR0ltamNvZE1OdEluem5ZLTRvWjYtNWJZ?oc=5",
-      "rank": 7
+      "rank": 10
+    },
+    {
+      "headline": "Andoni Iraola press conference | Villa an 'important' win, Chiesa impact, confidence and more - Liverpool FC",
+      "summary": "Andoni Iraola press conference | Villa an 'important' win, Chiesa impact, confidence and more Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSE5ubEdkMU1nTnpkNEVoRWdJbHZYaWNNdHdYMWR0N3JHTmthNURNcWJEOUFFSXpNaG8tVEZuSnd1UTZObW9rM2VjTlYtZmRVUmhncy1zeEZKVkZjX2RNYTJWeTNwc2tsUGgzU25PYTdxOVgxeGl4VmI1TFJQeXZTaG82ZHZzTmVpVm41MkJwdC1YaG1LZmJTcTlGQ2NlOU1zM09sZWl5dw?oc=5",
+      "rank": 11
     },
     {
       "headline": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa - Liverpool FC",
@@ -88,7 +132,18 @@
       "rank_score": 80.0,
       "date": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb1VPMm1yWFVpY1YwNWNhUWc3WEhUNnJCOXMtaktseW16WTZoQkd3czkwbjRfQ28wWm9yalF1OGVydE1kWHZKSV9VNk5XRGdONVVOaUZ6eE56TWllc29iNGFmaUZGbkpjTUtJLVZCc1BpeUl5OU1DcU5OMG81bUdoWG45cWJCU3NpMnVNMmNBUmpTOU5oRW1KeUZoOUdSZjc4SzJNMEJPaTF1Vmp1cXdF?oc=5",
-      "rank": 8
+      "rank": 12
+    },
+    {
+      "headline": "Video: Watch Andoni Iraola's post-Aston Villa press conference - Liverpool FC",
+      "summary": "Video: Watch Andoni Iraola's post-Aston Villa press conference Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakNtSUQtcTlqSXluODZoeVQyX2wtYmhwVWdQemNZV1VBQWNjM25aTHF2QXlORHJmSWZScFZBOUtBUFE0ZTFhUEdOOWFKcTlPSm9YcjZfdHFIdDJUX0JvUERicHVwZmpEZFRZdGwyN3pPakNiSmZCTGl6UmlGVkhITzAxTk5lS1I1MW4wNjdSWW9KTkhYMm53dk52Zm1TZjl0c0J3cQ?oc=5",
+      "rank": 13
     },
     {
       "headline": "Andoni Iraola's press conference | Aston Villa vs Liverpool - Liverpool FC",
@@ -99,7 +154,18 @@
       "rank_score": 80.0,
       "date": "2026-12-30",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWQzVPbjNSTVZXVVZEQ3lMQ1FNb1NuWnVHMU9KZThZQ010eHNfd01GalVFa0E3Qkhlel85M1NXb3RlSDYteE5DSDlrdkVPTVpvWWhCaFo4MVRDN0V2UDRjb1RfQjB1MFR0dnpudVFLMUNfX3JNN0NESHRRNA?oc=5",
-      "rank": 9
+      "rank": 14
+    },
+    {
+      "headline": "Liverpool analysis: Comeback at Villa can be Andoni Iraola's sliding door - BBC",
+      "summary": "Liverpool analysis: Comeback at Villa can be Andoni Iraola's sliding door BBC",
+      "source": "BBC",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45WmpaV2hkb1BObUtVT1N1NHBleWE4Q1Y1MlVrTnlHOWFYckhXUjZfbHFKX1lHa0xaVzhkZmQ0MFVxcnAzVGlsTnVFN0ZnMWR5THZQaFNhb0F1NmlQejJhWVRUMURZM3JC?oc=5",
+      "rank": 15
     },
     {
       "headline": "Andoni Iraola says Liverpool squad struggling with illness: ‘Every day someone comes in with a temperature’ - The New York Times",
@@ -110,7 +176,18 @@
       "rank_score": 80.0,
       "date": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2VVYk1FS0ctYTB6WkZ0SWZ1LU1idXZHeHg4Z1Bud0RSRktOZ204M3huNjA4OUNDSzV6ZUZLZkVudlJkUlRuVUhfeTNmcjVBUGZtVkJ1dWxEcFJFdnkxdDlMTGtMd3N3QUQ1VGFvcld3eW93WExkSGt2ZlFoTEdtSEtzUXdBR3R6dG9UbGFn?oc=5",
-      "rank": 10
+      "rank": 16
+    },
+    {
+      "headline": "Giovanni Leoni makes Premier League debut for Liverpool - Liverpool FC",
+      "summary": "Giovanni Leoni makes Premier League debut for Liverpool Liverpool FC",
+      "source": "Liverpool FC",
+      "credibility": 10,
+      "relevance": 80,
+      "rank_score": 80.0,
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVNLSEdzX2ctbGVWS2xsTnNGSFN0RUIxZ3hFcW9MZHBxYnhXcmVtTzYzSmJ3LW5oMGllOUVyX1pSZVVMMTlkb0RWYXNVSDlESlF4amUxeG1iOVNoMlNOekIxU0tvMjFSRXhTdEJaVWVTSFhOS1VNMXotalhuamptUVhSd3BfRHg3VWRpaFdpejQxUQ?oc=5",
+      "rank": 17
     },
     {
       "headline": "Alexander Isak interview | Year in review and Liverpool's targets for 2027 - Liverpool FC",
@@ -121,18 +198,7 @@
       "rank_score": 80.0,
       "date": "2026-12-30",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTZQZlVkTm5PUmhwcExubkFzT084QWVQMENUT1dzZDVITnpBU2Rld2ZERmY0SmJCeXFCRWF3RDdoWlYxLUJiTXB3anVWeFloUHF2dnJHVkloQXpTbFBqQ2liRHpOdU9ibkRwVHhwU296VXoyWXJsemZqRk9fazZyNExMX3V4UjVLVHVnNV9rYjE0MG84QlZuV2kybGpVOHVY?oc=5",
-      "rank": 11
-    },
-    {
-      "headline": "Liverpool transfer news as Cody Gakpo linked with shock January departure - Read Liverpool",
-      "summary": "Liverpool transfer news as Cody Gakpo linked with shock January departure Read Liverpool",
-      "source": "Read Liverpool",
-      "credibility": 10,
-      "relevance": 77,
-      "rank_score": 77.0,
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2p3bVljZzdFRVVWOGI2S29CNnNGYU15Z2gtdVlrdWZUNUpaYVhoT21wOUhwVVZwcHloOWVoYnNzbFh5OE1YYXdUV3BLUm05VGdBRElJQmdFMGFnNC1idjVodllaYXVPZzdSdHdPYlBnUk1ENVBMWTV1Y3o3LWUwOHFfNDR6T2dGMzZFOGpfMHphR0tPTUVhenV6c3o2ZUktc0YyYy14Q1FZLXc?oc=5",
-      "rank": 12
+      "rank": 18
     },
     {
       "headline": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more - The New York Times",
@@ -143,7 +209,7 @@
       "rank_score": 77.0,
       "date": "2026-12-28",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1VmOUF1azhGN2NmVXplYUZ1UzhrbXRrYS15QnB1SjViYl9IR3FtRjFiMk5vbThDSVp1cUdySFY2WmYyUnlDdUphZExTeWNhUWExZnBPNDN4QzFlMlVxdWROUW90NHZWQkh1S1lWOVpjRmxpYllhV1pMQTNoMWdWa2MzeHJOcEZmanBYVEJ3VjNma25FOVRSWDh1OUFtQVp4X3dOalZ4TEI2ZnBvakh3UFI2N0I2LXZQTWVSU21STkNqYUNibl9DSXp6VVJvY0dyM1o0?oc=5",
-      "rank": 13
+      "rank": 19
     },
     {
       "headline": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
@@ -154,7 +220,7 @@
       "rank_score": 76.5,
       "date": "2026-12-26",
       "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-      "rank": 14
+      "rank": 20
     },
     {
       "headline": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
@@ -165,7 +231,7 @@
       "rank_score": 76.5,
       "date": "2026-12-23",
       "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "rank": 15
+      "rank": 21
     },
     {
       "headline": "Liverpool transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
@@ -176,7 +242,7 @@
       "rank_score": 76.5,
       "date": "2026-12-26",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN0xSQ1gwWDFfSVQyZUU2Ul8zaEplajRXbkN4bWFxNW9rMkNmbWFMQmxfWWpMemdnV0h6VGdzQnZaY0pFQ2xIVEV2RDNvcVN0TS1LZ2tHbEZKeDV4RFpOcTRHRlBGdjZhVXpfdHJPUGVfd04tckg3Q2pDWW1CdHNjS3psSGRtSlZ2cUREdzR2SXRZWjlBT0I1WTdVeFpWbUtVSkJYWkhVMmxUcTBwelR1NlNETUhjakFxYkdja0dUMmVHWFhfRTdfcG4yZVlvbnhNbTRNY2YyV1llY25qdVhybGh2eFh1T2J4SnpzU0FKcw?oc=5",
-      "rank": 16
+      "rank": 22
     },
     {
       "headline": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City - Liverpool FC",
@@ -187,7 +253,7 @@
       "rank_score": 76.0,
       "date": "2026-12-26",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVExhV2RlMmMtN0RuZENzZ2ZuLUxKTmpucU53bW4xcXFEZnBsMzdLVlJSNGFxVmptSzdPQnBidGpjdHE4WE1LX2pjZ09KX1JSY3NmdklJN3ZqbWJ4djN0WkNKVUZtYXV3eWlQdDJrTkswZVU3X2ZmNGNiLURrUnBQVy1FTk5hLXJWallWVU1YbFgtRExuaE9OWkxXZmFPOHNIaUJGOUh6dw?oc=5",
-      "rank": 17
+      "rank": 23
     },
     {
       "headline": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
@@ -198,7 +264,7 @@
       "rank_score": 75.6,
       "date": "2026-12-19",
       "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
-      "rank": 18
+      "rank": 24
     },
     {
       "headline": "Liverpool 2-1 Tottenham: Premier League – as it happened",
@@ -209,7 +275,7 @@
       "rank_score": 75.6,
       "date": "2026-12-19",
       "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-      "rank": 19
+      "rank": 25
     },
     {
       "headline": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
@@ -220,7 +286,18 @@
       "rank_score": 75.6,
       "date": "2026-12-15",
       "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
-      "rank": 20
+      "rank": 26
+    },
+    {
+      "headline": "Aston Villa vs Liverpool: Florian Wirtz scores Reds' fifth at Villa Park! - Sky Sports",
+      "summary": "Aston Villa vs Liverpool: Florian Wirtz scores Reds' fifth at Villa Park! Sky Sports",
+      "source": "Sky Sports",
+      "credibility": 9,
+      "relevance": 80,
+      "rank_score": 75.6,
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSGw3UXdFdkQ3VC1PMXFEa3MwUGxlUl9LY0gyTFJoTGwtY0V0NE9IZ0p6d2pnX2ltekh5SVlqNEphREdaVFU0VWVxY1VEcGJFQVdCSUZPZTBxektEdWJlWEwzb0I5c3hvU09ZTXFrX3MzT2x6Y1J0OV9aek5RYnc2SE5jaVRCSlQyNzlxTUwxeWtxVFllLVE?oc=5",
+      "rank": 27
     },
     {
       "headline": "Liverpool line-ups vs Aston Villa decided as Florian Wirtz returns and Dominik Szoboszlai moved",
@@ -231,105 +308,28 @@
       "rank_score": 75.2,
       "date": "2026-12-30",
       "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-vs-aston-35116535",
-      "rank": 21
-    },
-    {
-      "headline": "Aston Villa v Liverpool: Team news - Liverpool FC",
-      "summary": "Aston Villa v Liverpool: Team news Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 75,
-      "rank_score": 75.0,
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWEVzMTZYc1k0bG41ZjFjRFNHNWNVcUFnS2ZjZ1IzeTlBcVFHSWZhMEcycmkweWJNQS1sNHgyTzJYeTU1T2NodjFYUnE1aEl2YlBiRlAzY1NXakdnZnZVTVptckVuWHU2T2xRTDhhMWM5SDJONGZEMExRd2F6T25uU1FGam9NNXc?oc=5",
-      "rank": 22
-    },
-    {
-      "headline": "Team news: Confirmed Liverpool line-up v Aston Villa - Liverpool FC",
-      "summary": "Team news: Confirmed Liverpool line-up v Aston Villa Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 75,
-      "rank_score": 75.0,
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1Z2V21UeHR2V1k2emJWYk5tcm1BenJtVWRyRXVKNTFYUDZzbk1YY0IwVzhSQzJ1WFdvZnlmZ25TV3ZDZjluVXFSeGswdzFPQjZ4QkZxeUhFZWctY01lNmtzYWI1SmxTaGFnd09aZ0dCODl1emtQSkdHR1BuMllTYnl5OFdVc21JS3E0UQ?oc=5",
-      "rank": 23
-    },
-    {
-      "headline": "Galatasaray agree increased clause amount for Liverpool and Tottenham target - Liverpool FC",
-      "summary": "Galatasaray agree increased clause amount for Liverpool and Tottenham target Liverpool FC",
-      "source": "Liverpool FC",
-      "credibility": 10,
-      "relevance": 75,
-      "rank_score": 75.0,
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYklJY1lQb2FFazJrb1FhY3JFSVJqX3F3U01UdnY0V2NfN3hQd1Jrb0tkYlBsby1MMDNMa28yVFVzd0hZeFo0eVdFcmswQkZqak9lU1ZpMEc4cG9jTEVZOXY0WEZGLUZkXzZIRlczWElEek83MU4tTm0xSnE3OWxqQTFvVGNhMGNEcElteTR5SjVBNjdUQngtdG82QklSUWZ6UVQ1QUpfcVpsOFRlMnc?oc=5",
-      "rank": 24
-    },
-    {
-      "headline": "Liverpool loan watch: Djylian N’Guessan expected to join in January, what next for Harvey Elliott? - The Athletic - The New York Times",
-      "summary": "Liverpool loan watch: Djylian N’Guessan expected to join in January, what next for Harvey Elliott? - The Athletic The New York Times",
-      "source": "The New York Times",
-      "credibility": 10,
-      "relevance": 75,
-      "rank_score": 75.0,
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa3BHdGoxQjNWWmc0YjlFMHV3OEdzaXJQWW1pdTJ2LTc1NkVFcW5PYjFpSzhNYWxSeGgyVldwSEdxUDlXbjA5Y2dMczVKYld4cF9SMUZaRUpDMjJnYm9fb1IzVGFMR0VsRlpaazUwa3VWeUEtLXZGOTgtRjF4VVYxNlRfejNhXzZoRFFELThVVFFmbmx6QlUwVGkycXIzU0ZCX3BXMnh5bkNNdm9fUVBlT25WeUdwSzhiUDg4NW56Vjh1R2Jhd2E0V1RGTkxlQllGZi1ZYktySFhHbk1JX2lGYQ?oc=5",
-      "rank": 25
-    },
-    {
-      "headline": "Cody Gakpo ‘has no January transfer plans’ – with injury boost for Liverpool - This Is Anfield",
-      "summary": "Cody Gakpo ‘has no January transfer plans’ – with injury boost for Liverpool This Is Anfield",
-      "source": "This Is Anfield",
-      "credibility": 6,
-      "relevance": 95,
-      "rank_score": 74.1,
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3FoemhaTkFpNTRTNGZTZHZfdlBDZWxwNkludXotSGd6RldJV04zUmoxaGpvZXNTOUFXLUJnZUpVTUtJdU1ub2MzZVRyMWk0N2ZVZ2dmVHg3UlhmXzhydGt0NFY1cXB2VTVOd0hpaTZZNHdiYzYyemR3N1NQaGlNZHNQekYzVE80NXZQa0VWRkdPT2ktdGtpV2dmaUFqRTdJWmw3MGlIV0JrUTdmbTFvcg?oc=5",
-      "rank": 26
-    },
-    {
-      "headline": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly - Sky Sports",
-      "summary": "Hull 1-1 Liverpool: Joe Gomez and Andoni Iraola criticise referee 'mistakes' after controversial injury incident proves costly Sky Sports",
-      "source": "Sky Sports",
-      "credibility": 9,
-      "relevance": 77,
-      "rank_score": 72.8,
-      "date": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdG9DVVRuLU5ybEpYenh5LUJiem9leXNmZlFweldQQlRRdnh0MzFzVTlyZktMd2lKQjYyYUV5SUtvWXNZbGpsZXdhNjllMHpQNkJNQ1BuN2xQVnNWdTNCV2ZqN29SM3dCaDNiQUhKSXhFZzZtTVNibE8zVF9fOXJ2NldxcEdnT3Z0a3lwSy1IdzQyWC1mSlYzdHp2M2owUEpjN01tclFPbHY5V0pYbGljQ2ZPbzBtakFzVWwyQXAyU19CaFRSVlR1THAyN01sdlc4MzJhTGlTR0dHeEJm?oc=5",
-      "rank": 27
-    },
-    {
-      "headline": "‘Impossible to say’ – Andoni Iraola provides Liverpool squad update ahead of Aston Villa clash",
-      "summary": "Andoni Iraola has said he’s none the wiser as to what players Liverpool will have available for their Premier League clash away to Aston Villa on Wednesday night. A depleted Reds side were held to a 1-1 draw at Hull City on Boxing Day, with",
-      "source": "Empire of the Kop",
-      "credibility": 5,
-      "relevance": 100,
-      "rank_score": 72.5,
-      "date": "2026-12-29",
-      "url": "https://www.empireofthekop.com/2026/12/29/iraola-provides-liverpool-squad-update-ahead-of-villa-clash/",
       "rank": 28
     },
     {
-      "headline": "Premier League rivals won’t give up on ‘complex’ transfer raid for ‘brilliant’ Liverpool star",
-      "summary": "One Liverpool player reportedly remains a primary transfer target for a rival Premier League club, despite a deal likely to be ‘complex’ to pull off. Cody Gakpo appeared to be on the brink of leaving Anfield for Manchester City at the end o",
-      "source": "Empire of the Kop",
-      "credibility": 5,
-      "relevance": 100,
-      "rank_score": 72.5,
-      "date": "2026-12-29",
-      "url": "https://www.empireofthekop.com/2026/12/29/gakpo-liverpool-tottenham-transfer-latest/",
+      "headline": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "source": "BBC Sport",
+      "credibility": 10,
+      "relevance": 75,
+      "rank_score": 75.0,
+      "date": "2026-12-31",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
       "rank": 29
     },
     {
-      "headline": "Note to self: NEVER touch Szoboszlai's hair",
-      "summary": "Szoboszlai recoils after someone tries to touch his hair after he scores for Liverpool",
+      "headline": "Liverpool score five as they fight back to beat 10-man Villa",
+      "summary": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half.",
       "source": "BBC Sport",
       "credibility": 10,
-      "relevance": 72,
-      "rank_score": 72.0,
-      "date": "2026-12-28",
-      "url": "https://www.bbc.co.uk/sport/videos/cm788wp33l9lo?at_medium=RSS&at_campaign=rss",
+      "relevance": 75,
+      "rank_score": 75.0,
+      "date": "2026-12-30",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
       "rank": 30
     }
   ],
@@ -401,10 +401,10 @@
         "meta": "LW · Tottenham interest",
         "fee": "€45–85m",
         "p": "Low",
-        "mentions": 7,
-        "source": "Read Liverpool",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2p3bVljZzdFRVVWOGI2S29CNnNGYU15Z2gtdVlrdWZUNUpaYVhoT21wOUhwVVZwcHloOWVoYnNzbFh5OE1YYXdUV3BLUm05VGdBRElJQmdFMGFnNC1idjVodllaYXVPZzdSdHdPYlBnUk1ENVBMWTV1Y3o3LWUwOHFfNDR6T2dGMzZFOGpfMHphR0tPTUVhenV6c3o2ZUktc0YyYy14Q1FZLXc?oc=5",
-        "date": "2026-12-28",
+        "mentions": 4,
+        "source": "Liverpool FC",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVExhV2RlMmMtN0RuZENzZ2ZuLUxKTmpucU53bW4xcXFEZnBsMzdLVlJSNGFxVmptSzdPQnBidGpjdHE4WE1LX2pjZ09KX1JSY3NmdklJN3ZqbWJ4djN0WkNKVUZtYXV3eWlQdDJrTkswZVU3X2ZmNGNiLURrUnBQVy1FTk5hLXJWallWVU1YbFgtRExuaE9OWkxXZmFPOHNIaUJGOUh6dw?oc=5",
+        "date": "2026-12-26",
         "active": true
       },
       {
@@ -430,17 +430,20 @@
         "active": true
       },
       {
-        "who": "Curtis Jones",
-        "meta": "CM · Inter Milan",
-        "fee": "~£35m",
-        "p": "Medium",
-        "mentions": 0,
-        "active": false
-      },
-      {
         "who": "Federico Chiesa",
         "meta": "RW · seeking minutes",
         "fee": "undisclosed",
+        "p": "Low",
+        "mentions": 2,
+        "source": "Liverpool FC",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSE5ubEdkMU1nTnpkNEVoRWdJbHZYaWNNdHdYMWR0N3JHTmthNURNcWJEOUFFSXpNaG8tVEZuSnd1UTZObW9rM2VjTlYtZmRVUmhncy1zeEZKVkZjX2RNYTJWeTNwc2tsUGgzU25PYTdxOVgxeGl4VmI1TFJQeXZTaG82ZHZzTmVpVm41MkJwdC1YaG1LZmJTcTlGQ2NlOU1zM09sZWl5dw?oc=5",
+        "date": "2026-12-31",
+        "active": true
+      },
+      {
+        "who": "Curtis Jones",
+        "meta": "CM · Inter Milan",
+        "fee": "~£35m",
         "p": "Medium",
         "mentions": 0,
         "active": false
